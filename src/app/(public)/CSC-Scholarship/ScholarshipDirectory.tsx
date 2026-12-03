@@ -295,65 +295,6 @@ export default function ScholarshipDirectory() {
           </div>
         </div>
       </section>
-        <div className="grid gap-6 lg:grid-cols-[1.3fr_.7fr]">
-          <article className="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm md:p-8">
-            <div className="mb-3 flex items-center gap-2 text-xs font-black uppercase tracking-[.16em] text-[#C8102E]">
-              <span className="h-2 w-2 rounded-full bg-[#C8102E]" /> About the CSC Scholarship
-            </div>
-            <h2 className="text-2xl font-black text-[#1B3A6B] md:text-3xl">What is the Chinese Government Scholarship?</h2>
-            <p className="mt-4 text-sm leading-7 text-slate-600 md:text-base">
-              The Chinese Government Scholarship (CGS) is a scholarship programme established by the Government of the People’s Republic of China to support international students, teachers and scholars undertaking study or research at designated Chinese higher-education institutions. The Ministry of Education entrusts the China Scholarship Council (CSC) with the administration of the programme, including international student recruitment and scholarship management.
-            </p>
-            <p className="mt-3 text-sm leading-7 text-slate-600 md:text-base">
-              Depending on the specific scholarship scheme and award, support may be full or partial. A full award commonly includes tuition, university accommodation or an accommodation subsidy, a monthly living allowance and comprehensive medical insurance. Eligibility, degree levels, language requirements, benefits and deadlines vary by programme, country and host university.
-            </p>
-            <div className="mt-5 flex flex-wrap gap-3">
-              <a href={OFFICIAL_CSC} target="_blank" rel="noreferrer" className="inline-flex items-center gap-2 text-sm font-bold text-[#1B3A6B] hover:text-[#C8102E]">
-                Official CSC / Campus China <ExternalLink className="h-4 w-4" />
-              </a>
-              <a href={OFFICIAL_GUIDE} target="_blank" rel="noreferrer" className="inline-flex items-center gap-2 text-sm font-bold text-[#1B3A6B] hover:text-[#C8102E]">
-                Ministry of Education overview <ExternalLink className="h-4 w-4" />
-              </a>
-            </div>
-          </article>
-          <aside className="rounded-2xl border border-[#29ABE2]/25 bg-[#EAF7FD] p-6 md:p-7">
-            <div className="flex items-center gap-2 text-sm font-black text-[#1B3A6B]">
-              <CheckCircle2 className="h-5 w-5 text-[#16845B]" /> Important to know
-            </div>
-            <ul className="mt-4 space-y-3 text-sm leading-6 text-slate-700">
-              <li>• This page is an information and programme-search directory, not an official CSC application portal.</li>
-              <li>• A university or major appearing here does not guarantee that it is open for CSC funding in the current intake.</li>
-              <li>• Always confirm the current scholarship category, agency number, major and deadline with the official university or dispatching authority.</li>
-              <li>• CSC decisions are made by the relevant scholarship authorities, not by Globlearn Education.</li>
-            </ul>
-          </aside>
-        </div>
-
-        <div id="how-to-apply" className="mt-10 scroll-mt-24 rounded-2xl bg-[#0A1628] p-6 text-white md:p-8">
-          <div className="max-w-3xl">
-            <p className="text-xs font-black uppercase tracking-[.18em] text-[#29ABE2]">Application roadmap</p>
-            <h2 className="mt-2 text-2xl font-black md:text-3xl">How the CSC application process generally works</h2>
-            <p className="mt-3 text-sm leading-7 text-white/65">The exact route depends on the scholarship category and the receiving authority. Follow the current instructions issued for your country and chosen university.</p>
-          </div>
-          <div className="mt-7 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
-            {[
-              ["01", "Choose your programme", "Check the designated university, eligible degree level, major, teaching language and current intake."],
-              ["02", "Confirm the application route", "Type A applications generally go through the relevant dispatching authority; Type B applications are submitted to participating universities."],
-              ["03", "Prepare and submit documents", "Follow the receiving authority’s checklist and complete the CSC online application when instructed."],
-              ["04", "Selection and follow-up", "Monitor official email and portal updates. The relevant authorities and university conduct the review and admission process."],
-            ].map(([number, title, description]) => (
-              <div key={number} className="rounded-xl border border-white/10 bg-white/[.06] p-5">
-                <div className="text-sm font-black text-[#29ABE2]">{number}</div>
-                <h3 className="mt-3 font-extrabold">{title}</h3>
-                <p className="mt-2 text-xs leading-6 text-white/60">{description}</p>
-              </div>
-            ))}
-          </div>
-          <a href={OFFICIAL_APPLICATION} target="_blank" rel="noreferrer" className="mt-7 inline-flex items-center gap-2 rounded-xl bg-[#C8102E] px-5 py-3 text-sm font-bold text-white transition hover:bg-[#A50D25]">
-            CSC online application system <ExternalLink className="h-4 w-4" />
-          </a>
-        </div>
-      </section>
 
       <section id="university-directory" className="scroll-mt-20 border-y border-slate-200 bg-white px-4 py-12 md:py-16">
         <div className="mx-auto max-w-6xl">
