@@ -216,10 +216,10 @@ export default function ScholarshipDirectory() {
           <div className="grid items-end gap-10 lg:grid-cols-[1.2fr_.8fr]">
             <div>
               <h1 className="max-w-3xl text-4xl font-black leading-tight md:text-6xl">
-                Explore the <span className="text-[#29ABE2]">Chinese Government</span> Scholarship
+                Chinese Government <span className="text-[#29ABE2]">Scholarship</span> in China
               </h1>
               <p className="mt-6 max-w-2xl text-base leading-8 text-white/75 md:text-lg">
-                Understand CSC scholarship routes and explore university programme listings across Bachelor’s, Master’s and PhD levels.
+                Explore CSC scholarship information and university options for Bachelor’s, Master’s and PhD applicants. Master’s programme data is currently available; Bachelor’s and PhD listings will be added soon.
               </p>
               <div className="mt-8 flex flex-wrap gap-3">
                 <a href="#university-directory" className="rounded-xl bg-[#C8102E] px-6 py-3.5 text-sm font-extrabold text-white shadow-lg transition hover:-translate-y-0.5 hover:bg-[#A50D25]">
