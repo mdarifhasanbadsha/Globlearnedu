@@ -16,6 +16,7 @@ const ADMISSION_LINKS = [
   { label: "All Universities", href: "/universities" },
   { label: "Programs", href: "/programs" },
   { label: "Scholarships", href: "/scholarships" },
+  { label: "CSC Scholarship", href: "/CSC-Scholarship" },
   { label: "Track Application", href: "/track" },
   { label: "Partner Program", href: "/partner" },
   { label: "Refer & Earn", href: "/refer-and-earn" },
