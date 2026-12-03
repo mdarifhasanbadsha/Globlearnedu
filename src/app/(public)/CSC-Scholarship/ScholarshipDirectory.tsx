@@ -1,9 +1,8 @@
 "use client";
 
 import { useEffect, useMemo, useState } from "react";
-import Link from "next/link";
 import {
-  ArrowDownAZ, ArrowUpDown, BookOpen, CheckCircle2, ChevronDown, ChevronLeft,
+  ArrowUpDown, BookOpen, CheckCircle2, ChevronDown, ChevronLeft,
   ChevronRight, ExternalLink, GraduationCap, MapPin, Search, SlidersHorizontal,
   Sparkles, X
 } from "lucide-react";
@@ -72,6 +71,13 @@ export default function ScholarshipDirectory() {
   );
   const disciplines = useMemo(
     () => [...new Set(universities.flatMap((u) => Object.keys(u.groups)))].sort(),
+    [universities]
+  );
+  const searchSuggestions = useMemo(
+    () => [...new Set([
+      ...universities.map((u) => u.name),
+      ...universities.flatMap((u) => Object.values(u.groups).flat()),
+    ])].sort(),
     [universities]
   );
 
@@ -260,9 +266,12 @@ export default function ScholarshipDirectory() {
               <div className="mt-6 rounded-2xl border border-slate-200 bg-slate-50 p-4 md:p-5">
                 <div className="relative">
                   <Search className="pointer-events-none absolute left-4 top-1/2 h-5 w-5 -translate-y-1/2 text-slate-400" />
-                  <input value={query} onChange={(e) => setQuery(e.target.value)}
+                  <input list="csc-directory-suggestions" value={query} onChange={(e) => setQuery(e.target.value)}
                     placeholder="Search university, major, discipline, city or agency code..."
                     className="w-full rounded-xl border border-slate-200 bg-white py-4 pl-12 pr-4 text-sm outline-none transition placeholder:text-slate-400 focus:border-[#29ABE2] focus:ring-4 focus:ring-[#29ABE2]/10" />
+                  <datalist id="csc-directory-suggestions">
+                    {searchSuggestions.map((item) => <option key={item} value={item} />)}
+                  </datalist>
                   {query && <button type="button" onClick={() => setQuery("")} aria-label="Clear search" className="absolute right-3 top-1/2 -translate-y-1/2 rounded-lg p-2 text-slate-400 hover:bg-slate-100"><X className="h-4 w-4" /></button>}
                 </div>
                 <div className="mt-4 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
