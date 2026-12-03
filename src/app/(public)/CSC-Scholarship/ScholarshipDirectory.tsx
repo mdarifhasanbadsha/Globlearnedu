@@ -18,7 +18,7 @@ type University = {
   groups: Record<string, string[]>;
 };
 
-const PAGE_SIZE = 12;
+const PAGE_SIZE = 30;
 const OFFICIAL_CSC = "https://www.campuschina.org/";
 const OFFICIAL_APPLICATION = "https://studyinchina.csc.edu.cn/#/login";
 const OFFICIAL_GUIDE = "https://www.moe.gov.cn/cooperation_exchanges/201506/t20150626_191373.html";
@@ -102,6 +102,7 @@ export default function ScholarshipDirectory() {
   const [loading, setLoading] = useState(true);
   const [loadError, setLoadError] = useState(false);
   const [level, setLevel] = useState<"masters" | "bachelor" | "phd">("masters");
+  const [showCscDetails, setShowCscDetails] = useState(false);
   const [query, setQuery] = useState("");
   const [province, setProvince] = useState("");
   const [city, setCity] = useState("");
@@ -215,18 +216,20 @@ export default function ScholarshipDirectory() {
           <div className="grid items-end gap-10 lg:grid-cols-[1.2fr_.8fr]">
             <div>
               <h1 className="max-w-3xl text-4xl font-black leading-tight md:text-6xl">
-                Find your path to a <span className="text-[#29ABE2]">Master’s</span> degree in China
+                Explore the <span className="text-[#29ABE2]">Chinese Government</span> Scholarship
               </h1>
               <p className="mt-6 max-w-2xl text-base leading-8 text-white/75 md:text-lg">
-                Learn how the CSC scholarship works, then explore universities and Master’s major listings with practical search and filtering tools.
+                Understand CSC scholarship routes and explore university programme listings across Bachelor’s, Master’s and PhD levels.
               </p>
               <div className="mt-8 flex flex-wrap gap-3">
                 <a href="#university-directory" className="rounded-xl bg-[#C8102E] px-6 py-3.5 text-sm font-extrabold text-white shadow-lg transition hover:-translate-y-0.5 hover:bg-[#A50D25]">
                   Explore universities
                 </a>
-                <a href="#how-to-apply" className="rounded-xl border border-white/30 bg-white/10 px-6 py-3.5 text-sm font-bold text-white transition hover:bg-white/15">
-                  Application process
-                </a>
+                <button type="button" aria-expanded={showCscDetails} aria-controls="all-about-csc"
+                  onClick={() => setShowCscDetails((open) => !open)}
+                  className="inline-flex items-center gap-2 rounded-xl border border-white/30 bg-white/10 px-6 py-3.5 text-sm font-bold text-white transition hover:bg-white/15">
+                  All About CSC <ChevronDown className={`h-4 w-4 transition ${showCscDetails ? "rotate-180" : ""}`} />
+                </button>
               </div>
             </div>
             <div className="grid grid-cols-2 gap-3">
@@ -242,10 +245,56 @@ export default function ScholarshipDirectory() {
               </div>
             </div>
           </div>
+          <div id="all-about-csc" hidden={!showCscDetails}
+            className="mt-8 overflow-hidden rounded-2xl border border-white/15 bg-white text-slate-700 shadow-2xl">
+            <div className="grid gap-0 lg:grid-cols-[1.15fr_.85fr]">
+              <div className="p-6 md:p-8">
+                <p className="text-xs font-black uppercase tracking-[.16em] text-[#C8102E]">All About CSC</p>
+                <h2 className="mt-2 text-2xl font-black text-[#1B3A6B] md:text-3xl">What is the Chinese Government Scholarship?</h2>
+                <p className="mt-4 text-sm leading-7 text-slate-600 md:text-base">
+                  The Chinese Government Scholarship (CGS) is a scholarship programme established by the Government of the People’s Republic of China to support international students, teachers and scholars undertaking study or research at designated Chinese higher-education institutions. The Ministry of Education entrusts the China Scholarship Council (CSC) with the administration of the programme, including international student recruitment and scholarship management.
+                </p>
+                <p className="mt-3 text-sm leading-7 text-slate-600 md:text-base">
+                  Depending on the specific scholarship scheme and award, support may be full or partial. A full award commonly includes tuition, university accommodation or an accommodation subsidy, a monthly living allowance and comprehensive medical insurance. Eligibility, degree levels, language requirements, benefits and deadlines vary by programme, country and host university.
+                </p>
+                <div className="mt-5 flex flex-wrap gap-4">
+                  <a href={OFFICIAL_CSC} target="_blank" rel="noreferrer" className="inline-flex items-center gap-2 text-sm font-bold text-[#1B3A6B] hover:text-[#C8102E]">Official CSC / Campus China <ExternalLink className="h-4 w-4" /></a>
+                  <a href={OFFICIAL_GUIDE} target="_blank" rel="noreferrer" className="inline-flex items-center gap-2 text-sm font-bold text-[#1B3A6B] hover:text-[#C8102E]">Ministry of Education overview <ExternalLink className="h-4 w-4" /></a>
+                </div>
+              </div>
+              <aside className="border-t border-slate-200 bg-[#EAF7FD] p-6 md:p-8 lg:border-l lg:border-t-0">
+                <h3 className="flex items-center gap-2 font-black text-[#1B3A6B]"><CheckCircle2 className="h-5 w-5 text-[#16845B]" /> Important to know</h3>
+                <ul className="mt-4 space-y-3 text-sm leading-6 text-slate-700">
+                  <li>• This is an information and programme-search directory, not an official CSC application portal.</li>
+                  <li>• A university or major appearing here does not guarantee that it is open for CSC funding in the current intake.</li>
+                  <li>• Confirm the scholarship category, agency number, major and deadline with the official university or dispatching authority.</li>
+                  <li>• Scholarship decisions are made by the relevant scholarship authorities, not by Globlearn Education.</li>
+                </ul>
+              </aside>
+            </div>
+            <div className="border-t border-slate-200 bg-[#0A1628] p-6 text-white md:p-8">
+              <p className="text-xs font-black uppercase tracking-[.18em] text-[#29ABE2]">Application roadmap</p>
+              <h3 className="mt-2 text-xl font-black md:text-2xl">How the CSC application process generally works</h3>
+              <p className="mt-2 max-w-3xl text-sm leading-6 text-white/65">The exact route depends on the scholarship category and receiving authority. Follow the current instructions issued for your country and chosen university.</p>
+              <div className="mt-6 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
+                {[
+                  ["01", "Choose your programme", "Check the designated university, eligible degree level, major, teaching language and current intake."],
+                  ["02", "Confirm the application route", "Type A applications generally go through the relevant dispatching authority; Type B applications are submitted to participating universities."],
+                  ["03", "Prepare and submit documents", "Follow the receiving authority’s checklist and complete the CSC online application when instructed."],
+                  ["04", "Selection and follow-up", "Monitor official email and portal updates. The relevant authorities and university conduct the review and admission process."],
+                ].map(([number, title, description]) => (
+                  <div key={number} className="rounded-xl border border-white/10 bg-white/[.06] p-4">
+                    <div className="text-sm font-black text-[#29ABE2]">{number}</div>
+                    <h4 className="mt-2 text-sm font-extrabold">{title}</h4>
+                    <p className="mt-2 text-xs leading-5 text-white/60">{description}</p>
+                  </div>
+                ))}
+              </div>
+              <a href={OFFICIAL_APPLICATION} target="_blank" rel="noreferrer" className="mt-6 inline-flex items-center gap-2 rounded-xl bg-[#C8102E] px-5 py-3 text-sm font-bold text-white transition hover:bg-[#A50D25]">CSC online application system <ExternalLink className="h-4 w-4" /></a>
+            </div>
+          </div>
         </div>
       </section>
-
-      <section className="mx-auto max-w-6xl px-4 py-10 md:py-14">
         <div className="grid gap-6 lg:grid-cols-[1.3fr_.7fr]">
           <article className="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm md:p-8">
             <div className="mb-3 flex items-center gap-2 text-xs font-black uppercase tracking-[.16em] text-[#C8102E]">
@@ -312,10 +361,10 @@ export default function ScholarshipDirectory() {
             <div>
               <p className="text-xs font-black uppercase tracking-[.18em] text-[#C8102E]">University & major finder</p>
               <h2 className="mt-2 text-3xl font-black text-[#1B3A6B] md:text-4xl">Search CSC university options</h2>
-              <p className="mt-3 max-w-2xl text-sm leading-6 text-slate-500">Search by university, major, discipline, province, city or agency code. Expand a university to see the available Master’s major listings in the supplied file.</p>
+              <p className="mt-3 max-w-2xl text-sm leading-6 text-slate-500">Search by university, major, discipline, province, city or agency code. The supplied file currently contains Master’s major listings only.</p>
             </div>
             <div className="flex items-center gap-2 self-start rounded-xl bg-[#EEF4FF] px-4 py-3 text-xs font-bold text-[#1B3A6B] md:self-auto">
-              <BookOpen className="h-4 w-4" /> Master’s directory
+              <BookOpen className="h-4 w-4" /> {level === "masters" ? "Master’s data available" : "Programme data coming soon"}
             </div>
           </div>
 
@@ -454,10 +503,10 @@ export default function ScholarshipDirectory() {
                   {filtered.length > PAGE_SIZE && (
                     <div className="mt-7 flex items-center justify-center gap-4">
                       <button type="button" disabled={page === 1} onClick={() => { setPage((p) => Math.max(1, p - 1)); document.getElementById("university-directory")?.scrollIntoView({ behavior: "smooth" }); }}
-                        className="inline-flex items-center gap-2 rounded-lg border border-slate-200 px-4 py-2.5 text-xs font-bold text-slate-600 disabled:cursor-not-allowed disabled:opacity-40"><ChevronLeft className="h-4 w-4" /> Previous</button>
-                      <span className="text-xs font-bold text-slate-500">Page {page} of {totalPages}</span>
+                        className="inline-flex min-h-12 items-center gap-2 rounded-xl border border-slate-200 bg-white px-6 py-3.5 text-sm font-extrabold text-slate-700 shadow-sm transition hover:border-[#29ABE2] hover:text-[#1B3A6B] disabled:cursor-not-allowed disabled:opacity-40"><ChevronLeft className="h-4 w-4" /> Previous</button>
+                      <span className="rounded-xl bg-[#EEF4FF] px-5 py-3.5 text-sm font-black text-[#1B3A6B]">Page {page} of {totalPages}</span>
                       <button type="button" disabled={page === totalPages} onClick={() => { setPage((p) => Math.min(totalPages, p + 1)); document.getElementById("university-directory")?.scrollIntoView({ behavior: "smooth" }); }}
-                        className="inline-flex items-center gap-2 rounded-lg border border-slate-200 px-4 py-2.5 text-xs font-bold text-slate-600 disabled:cursor-not-allowed disabled:opacity-40">Next <ChevronRight className="h-4 w-4" /></button>
+                        className="inline-flex min-h-12 items-center gap-2 rounded-xl border border-slate-200 bg-white px-6 py-3.5 text-sm font-extrabold text-slate-700 shadow-sm transition hover:border-[#29ABE2] hover:text-[#1B3A6B] disabled:cursor-not-allowed disabled:opacity-40">Next <ChevronRight className="h-4 w-4" /></button>
                     </div>
                   )}
                 </>
