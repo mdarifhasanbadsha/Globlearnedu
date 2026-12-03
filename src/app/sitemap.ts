@@ -15,6 +15,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${baseUrl}/universities`, priority: 0.9, changeFrequency: "weekly" as const },
     { url: `${baseUrl}/programs`, priority: 0.9, changeFrequency: "weekly" as const },
     { url: `${baseUrl}/scholarships`, priority: 0.9, changeFrequency: "weekly" as const },
+    { url: `${baseUrl}/CSC-Scholarship`, priority: 0.95, changeFrequency: "weekly" as const },
     { url: `${baseUrl}/blog`, priority: 0.8, changeFrequency: "daily" as const },
     { url: `${baseUrl}/compare`, priority: 0.7, changeFrequency: "weekly" as const },
     { url: `${baseUrl}/track`, priority: 0.6, changeFrequency: "monthly" as const },
