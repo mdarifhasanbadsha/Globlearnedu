@@ -471,12 +471,17 @@ export default function ScholarshipDirectory() {
         <div className="mx-auto max-w-6xl rounded-2xl border border-slate-200 bg-white p-6 md:p-8">
           <h2 className="text-xl font-black text-[#1B3A6B]">Sources & verification</h2>
           <p className="mt-2 text-sm leading-6 text-slate-500">For official scholarship rules, application notices and current university eligibility, use the primary sources below. The university-major directory on this page is based on the file supplied for this project and should be treated as a research starting point, not an official CSC award list.</p>
-          <div className="mt-5 grid gap-3 sm:grid-cols-2">
+          <div className="mt-5 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
             {[
               ["Study in China — CSC official portal", OFFICIAL_CSC],
               ["CSC online application system", OFFICIAL_APPLICATION],
               ["Ministry of Education — CSC programme overview", OFFICIAL_GUIDE],
-              ["University roster reference dataset", "https://github.com/roy-tian/cn-universities"],
+              ["National university roster — Ministry of Education", "https://www.moe.gov.cn/jyb_xxgk/s5743/s5744/A03/202606/t20260618_1441074.html"],
+              ["Project 985 — Ministry of Education", "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html"],
+              ["Project 211 — Ministry of Education", "https://www.moe.gov.cn/srcsite/A22/s7065/200512/t20051223_82762.html"],
+              ["Double First-Class — Ministry of Education", "https://www.moe.gov.cn/srcsite/A22/s7065/202202/t20220211_598710.html"],
+              ["C9 League — Nanjing University reference", "https://www.nju.edu.cn/info/1055/480851.htm"],
+              ["University roster cross-reference", "https://github.com/roy-tian/cn-universities"],
             ].map(([label, href]) => <a key={label} href={href} target="_blank" rel="noreferrer" className="flex items-center justify-between gap-3 rounded-xl border border-slate-200 px-4 py-3 text-sm font-bold text-[#1B3A6B] transition hover:border-[#29ABE2] hover:bg-sky-50">{label}<ExternalLink className="h-4 w-4 shrink-0 text-[#C8102E]" /></a>)}
           </div>
           <p className="mt-5 text-[11px] leading-5 text-slate-400">University classifications such as C9, Project 985, Project 211 and Double First-Class are descriptive labels from the supplied dataset. They do not indicate scholarship approval or guarantee admission.</p>
