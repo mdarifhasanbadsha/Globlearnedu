@@ -35,6 +35,66 @@ function normalise(value: string) {
     .replace(/[’']/g, "").replace(/&/g, " and ").replace(/[^a-z0-9]+/g, " ").trim();
 }
 
+const aliasGroups = [
+  ["ai", "artificial intelligence", "machine learning", "intelligent science", "deep learning"],
+  ["cs", "cse", "computer science", "computer technology", "computer software"],
+  ["it", "information technology"], ["ece", "electronic engineering", "communication engineering", "electronics"],
+  ["eee", "electrical engineering", "electric power"], ["cybersecurity", "cyber security", "information security", "cyberspace security"],
+  ["data analytics", "data science", "big data"], ["robotics", "robot engineering", "intelligent robot"],
+  ["mba", "business administration"], ["finance", "financial"], ["economics", "economic"],
+  ["medicine", "medical"], ["public health", "epidemiology"], ["agriculture", "agronomy", "agricultural"],
+  ["pharmacy", "pharmaceutical"], ["law", "legal"], ["aeronautical", "aerospace", "aviation"],
+  ["civil engineering", "structural engineering"], ["mechanical engineering", "mechanical design"],
+  ["architecture", "architectural"], ["environmental", "environment"], ["chemistry", "chemical"],
+  ["mathematics", "maths", "math"], ["language", "linguistics"], ["international relations", "international politics"],
+  ["education", "teaching"], ["management", "administration"], ["nuist", "nanjing university of information science and technology"],
+  ["pku", "peking university"], ["thu", "tsinghua university"], ["ustc", "university of science and technology of china"],
+  ["hit", "harbin institute of technology"], ["sjtu", "shanghai jiao tong university"],
+];
+
+function closeWord(a: string, b: string) {
+  if (a.length < 4 || Math.abs(a.length - b.length) > 2) return false;
+  const limit = a.length >= 8 ? 2 : 1;
+  let previousPrevious: number[] | null = null;
+  let previous = Array.from({ length: b.length + 1 }, (_, i) => i);
+  for (let i = 1; i <= a.length; i++) {
+    const row = [i];
+    let minimum = i;
+    for (let j = 1; j <= b.length; j++) {
+      let value = Math.min(row[j - 1] + 1, previous[j] + 1, previous[j - 1] + (a[i - 1] !== b[j - 1] ? 1 : 0));
+      if (i > 1 && j > 1 && a[i - 1] === b[j - 2] && a[i - 2] === b[j - 1] && previousPrevious) {
+        value = Math.min(value, previousPrevious[j - 2] + 1);
+      }
+      row[j] = value;
+      minimum = Math.min(minimum, value);
+    }
+    if (minimum > limit) return false;
+    previousPrevious = previous;
+    previous = row;
+  }
+  return previous[b.length] <= limit;
+}
+
+function searchEngine(raw: string) {
+  const q = normalise(raw);
+  const words = q.split(" ").filter((word) => !["and", "of", "the", "in", "at", "for"].includes(word));
+  const related = aliasGroups.filter((group) => group.includes(q)).flat().filter((alias) => alias !== q && alias.length > 3);
+  function has(value: string, word: string) {
+    return word.length <= 2 ? value.split(" ").includes(word) : value.includes(word);
+  }
+  function score(value: string) {
+    const s = normalise(value);
+    if (!q || !s) return 0;
+    if (s === q) return 100;
+    if (has(s, q)) return s.startsWith(q) ? 90 : 80;
+    if (related.some((alias) => has(s, alias))) return 69;
+    if (words.length && words.every((word) => has(s, word))) return 62;
+    if (words.length && words.every((word) => has(s, word) || s.split(" ").some((token) => closeWord(word, token)))) return 42;
+    return 0;
+  }
+  return { q, words, has, score };
+}
+
 const tiers = ["C9", "985", "211", "Double First-Class"];
 
 export default function ScholarshipDirectory() {
@@ -73,30 +133,48 @@ export default function ScholarshipDirectory() {
     () => [...new Set(universities.flatMap((u) => Object.keys(u.groups)))].sort(),
     [universities]
   );
-  const searchSuggestions = useMemo(
+  const searchTerms = useMemo(
     () => [...new Set([
       ...universities.map((u) => u.name),
+      ...universities.flatMap((u) => Object.keys(u.groups)),
       ...universities.flatMap((u) => Object.values(u.groups).flat()),
     ])].sort(),
     [universities]
   );
+  const searchSuggestions = useMemo(() => {
+    if (!normalise(query)) return [];
+    const engine = searchEngine(query);
+    return searchTerms.map((label) => ({ label, score: engine.score(label) }))
+      .filter((item) => item.score > 0)
+      .sort((a, b) => b.score - a.score || a.label.length - b.label.length || a.label.localeCompare(b.label))
+      .slice(0, 7);
+  }, [searchTerms, query]);
 
   const filtered = useMemo(() => {
-    const q = normalise(query);
+    const engine = searchEngine(query);
+    const { q, words, has, score } = engine;
     const items = universities.flatMap((u) => {
       if (province && u.province !== province) return [];
       if (city && u.city !== city) return [];
       if (status && u.status !== status) return [];
       if (selectedTiers.length && !selectedTiers.some((tier) => u.badges.includes(tier))) return [];
-      const groups = Object.entries(u.groups).filter(([name]) => !discipline || name === discipline)
-        .map(([name, majors]) => [name, majors.filter((major) => {
-          if (!q) return true;
-          return normalise([u.name, u.province, u.city, u.code, name, major].join(" ")).includes(q) ||
-            q.split(" ").every((word) => normalise([u.name, u.province, u.city, u.code, name, major].join(" ")).includes(word));
-        })] as [string, string[]])
+
+      const locationText = normalise([u.province, u.city, u.code].join(" "));
+      const matchesUniversity = !q || score(u.name) > 0 || score(locationText) > 0;
+      const visibleGroups = Object.entries(u.groups)
+        .filter(([name]) => !discipline || name === discipline)
+        .map(([name, majors]) => {
+          const matchingDiscipline = !q || score(name) > 0;
+          const matches = majors.filter((major) => {
+            if (!q || matchesUniversity || matchingDiscipline || score(major) > 0) return true;
+            const fields = [normalise(u.name), locationText, normalise(name), normalise(major)];
+            return words.length > 0 && words.every((word) =>
+              fields.some((field) => has(field, word) || field.split(" ").some((token) => closeWord(word, token)))
+            );
+          });
+          return [name, matches] as [string, string[]];
+        })
         .filter(([, majors]) => majors.length > 0);
-      const matchesUniversity = !q || normalise([u.name, u.province, u.city, u.code].join(" ")).includes(q);
-      const visibleGroups = matchesUniversity && q ? Object.entries(u.groups).filter(([name]) => !discipline || name === discipline) : groups;
       const hasPrograms = visibleGroups.some(([, majors]) => majors.length > 0);
       const statusOnly = u.status !== "Found" && !discipline && (!q || matchesUniversity);
       if (hasPrograms || statusOnly) {
@@ -270,7 +348,7 @@ export default function ScholarshipDirectory() {
                     placeholder="Search university, major, discipline, city or agency code..."
                     className="w-full rounded-xl border border-slate-200 bg-white py-4 pl-12 pr-4 text-sm outline-none transition placeholder:text-slate-400 focus:border-[#29ABE2] focus:ring-4 focus:ring-[#29ABE2]/10" />
                   <datalist id="csc-directory-suggestions">
-                    {searchSuggestions.map((item) => <option key={item} value={item} />)}
+                    {searchSuggestions.map((item) => <option key={item.label} value={item.label} />)}
                   </datalist>
                   {query && <button type="button" onClick={() => setQuery("")} aria-label="Clear search" className="absolute right-3 top-1/2 -translate-y-1/2 rounded-lg p-2 text-slate-400 hover:bg-slate-100"><X className="h-4 w-4" /></button>}
                 </div>
