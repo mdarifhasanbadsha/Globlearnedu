@@ -103,6 +103,7 @@ export default function ScholarshipDirectory() {
   const [loadError, setLoadError] = useState(false);
   const [level, setLevel] = useState<"masters" | "bachelor" | "phd">("masters");
   const [showCscDetails, setShowCscDetails] = useState(false);
+  const [showFilters, setShowFilters] = useState(false);
   const [query, setQuery] = useState("");
   const [province, setProvince] = useState("");
   const [city, setCity] = useState("");
@@ -206,7 +207,7 @@ export default function ScholarshipDirectory() {
 
   return (
     <main className="min-h-screen bg-slate-50 text-[#0A1628]">
-      <section className="relative overflow-hidden bg-[#1B3A6B] px-4 py-16 text-white md:py-20">
+      <section className="relative overflow-hidden bg-[#1B3A6B] px-4 py-10 text-white sm:py-14 md:py-20">
         <div className="absolute inset-0 opacity-20" aria-hidden="true"
           style={{ backgroundImage: "linear-gradient(rgba(41,171,226,.22) 1px,transparent 1px),linear-gradient(90deg,rgba(41,171,226,.22) 1px,transparent 1px)", backgroundSize: "46px 46px" }} />
         <div className="relative mx-auto max-w-6xl">
@@ -215,28 +216,28 @@ export default function ScholarshipDirectory() {
           </div>
           <div className="grid items-end gap-10 lg:grid-cols-[1.2fr_.8fr]">
             <div>
-              <h1 className="max-w-3xl text-4xl font-black leading-tight md:text-6xl">
+              <h1 className="max-w-3xl text-3xl font-black leading-tight sm:text-4xl md:text-6xl">
                 Chinese Government <span className="text-[#29ABE2]">Scholarship</span> in China
               </h1>
-              <p className="mt-6 max-w-2xl text-base leading-8 text-white/75 md:text-lg">
+              <p className="mt-4 max-w-2xl text-sm leading-7 text-white/75 sm:mt-6 sm:text-base sm:leading-8 md:text-lg">
                 Explore CSC scholarship information and university options for Bachelor’s, Master’s and PhD applicants. Master’s programme data is currently available; Bachelor’s and PhD listings will be added soon.
               </p>
-              <div className="mt-8 flex flex-wrap gap-3">
-                <a href="#university-directory" className="rounded-xl bg-[#C8102E] px-6 py-3.5 text-sm font-extrabold text-white shadow-lg transition hover:-translate-y-0.5 hover:bg-[#A50D25]">
+              <div className="mt-6 grid grid-cols-1 gap-3 sm:flex sm:flex-wrap">
+                <a href="#university-directory" className="min-h-12 rounded-xl bg-[#C8102E] px-5 py-3.5 text-center text-sm font-extrabold text-white shadow-lg transition hover:-translate-y-0.5 hover:bg-[#A50D25]">
                   Explore universities
                 </a>
                 <button type="button" aria-expanded={showCscDetails} aria-controls="all-about-csc"
                   onClick={() => setShowCscDetails((open) => !open)}
-                  className="inline-flex items-center gap-2 rounded-xl border border-white/30 bg-white/10 px-6 py-3.5 text-sm font-bold text-white transition hover:bg-white/15">
+                  className="inline-flex min-h-12 items-center justify-center gap-2 rounded-xl border border-white/30 bg-white/10 px-5 py-3.5 text-sm font-bold text-white transition hover:bg-white/15">
                   All About CSC <ChevronDown className={`h-4 w-4 transition ${showCscDetails ? "rotate-180" : ""}`} />
                 </button>
               </div>
             </div>
-            <div className="grid grid-cols-2 gap-3">
-              <div className="rounded-2xl border border-white/15 bg-white/10 p-5 backdrop-blur">
+            <div className="grid grid-cols-2 gap-2 sm:gap-3">
+              <div className="rounded-2xl border border-white/15 bg-white/10 p-3 backdrop-blur sm:p-5">
                 <GraduationCap className="mb-3 h-6 w-6 text-[#29ABE2]" />
-                <div className="text-3xl font-black">{loading ? "—" : universities.length}</div>
-                <div className="mt-1 text-xs text-white/65">Universities in supplied dataset</div>
+                <div className="text-2xl font-black sm:text-3xl">{loading ? "—" : universities.length}</div>
+                <div className="mt-1 text-[11px] leading-4 text-white/65 sm:text-xs">Universities in supplied dataset</div>
               </div>
               <div className="rounded-2xl border border-white/15 bg-white/10 p-5 backdrop-blur">
                 <BookOpen className="mb-3 h-6 w-6 text-[#29ABE2]" />
@@ -296,12 +297,12 @@ export default function ScholarshipDirectory() {
         </div>
       </section>
 
-      <section id="university-directory" className="scroll-mt-20 border-y border-slate-200 bg-white px-4 py-12 md:py-16">
+      <section id="university-directory" className="scroll-mt-16 border-y border-slate-200 bg-white px-3 py-8 sm:px-4 sm:py-12 md:py-16">
         <div className="mx-auto max-w-6xl">
           <div className="flex flex-col justify-between gap-5 md:flex-row md:items-end">
             <div>
               <p className="text-xs font-black uppercase tracking-[.18em] text-[#C8102E]">University & major finder</p>
-              <h2 className="mt-2 text-3xl font-black text-[#1B3A6B] md:text-4xl">Search CSC university options</h2>
+              <h2 className="mt-2 text-2xl font-black text-[#1B3A6B] sm:text-3xl md:text-4xl">Search CSC university options</h2>
               <p className="mt-3 max-w-2xl text-sm leading-6 text-slate-500">Search by university, major, discipline, province, city or agency code. The supplied file currently contains Master’s major listings only.</p>
             </div>
             <div className="flex items-center gap-2 self-start rounded-xl bg-[#EEF4FF] px-4 py-3 text-xs font-bold text-[#1B3A6B] md:self-auto">
@@ -309,7 +310,7 @@ export default function ScholarshipDirectory() {
             </div>
           </div>
 
-          <div className="mt-8 flex flex-wrap gap-2" role="tablist" aria-label="Study level">
+          <div className="mt-6 grid grid-cols-3 gap-2 sm:flex sm:flex-wrap" role="tablist" aria-label="Study level">
             {[
               ["masters", "Master’s"],
               ["bachelor", "Bachelor’s"],
@@ -317,7 +318,7 @@ export default function ScholarshipDirectory() {
             ].map(([key, label]) => (
               <button key={key} type="button" role="tab" aria-selected={level === key}
                 onClick={() => setLevel(key as "masters" | "bachelor" | "phd")}
-                className={`rounded-xl px-5 py-3 text-sm font-extrabold transition ${level === key ? "bg-[#1B3A6B] text-white shadow-md" : "border border-slate-200 bg-white text-slate-600 hover:border-[#29ABE2] hover:text-[#1B3A6B]"}`}>
+                className={`min-h-12 rounded-xl px-2 py-3 text-sm font-extrabold transition sm:px-5 ${level === key ? "bg-[#1B3A6B] text-white shadow-md" : "border border-slate-200 bg-white text-slate-600 hover:border-[#29ABE2] hover:text-[#1B3A6B]"}`}>
                 {label}
               </button>
             ))}
@@ -331,20 +332,27 @@ export default function ScholarshipDirectory() {
             </div>
           ) : (
             <>
-              <div className="mt-6 rounded-2xl border border-slate-200 bg-slate-50 p-4 md:p-5">
+              <div className="mt-5 rounded-2xl border border-slate-200 bg-slate-50 p-3 sm:p-4 md:p-5">
                 <div className="relative">
                   <Search className="pointer-events-none absolute left-4 top-1/2 h-5 w-5 -translate-y-1/2 text-slate-400" />
                   <input list="csc-directory-suggestions" value={query} onChange={(e) => setQuery(e.target.value)}
                     placeholder="Search university, major, discipline, city or agency code..."
-                    className="w-full rounded-xl border border-slate-200 bg-white py-4 pl-12 pr-4 text-sm outline-none transition placeholder:text-slate-400 focus:border-[#29ABE2] focus:ring-4 focus:ring-[#29ABE2]/10" />
+                    className="min-h-14 w-full rounded-xl border border-slate-200 bg-white py-4 pl-12 pr-11 text-base outline-none transition placeholder:text-slate-400 focus:border-[#29ABE2] focus:ring-4 focus:ring-[#29ABE2]/10" />
                   <datalist id="csc-directory-suggestions">
                     {searchSuggestions.map((item) => <option key={item.label} value={item.label} />)}
                   </datalist>
                   {query && <button type="button" onClick={() => setQuery("")} aria-label="Clear search" className="absolute right-3 top-1/2 -translate-y-1/2 rounded-lg p-2 text-slate-400 hover:bg-slate-100"><X className="h-4 w-4" /></button>}
                 </div>
-                <div className="mt-4 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
+                <div className="mt-3 flex items-center justify-between gap-3 sm:hidden">
+                  <span className="text-xs font-semibold text-slate-500">Narrow your results</span>
+                  <button type="button" aria-expanded={showFilters} onClick={() => setShowFilters((open) => !open)}
+                    className="inline-flex min-h-10 items-center gap-2 rounded-lg border border-slate-200 bg-white px-3 py-2 text-xs font-bold text-[#1B3A6B]">
+                    <SlidersHorizontal className="h-4 w-4" /> {showFilters ? "Hide filters" : "Filters"} <ChevronDown className={`h-4 w-4 transition ${showFilters ? "rotate-180" : ""}`} />
+                  </button>
+                </div>
+                <div className={`mt-4 grid grid-cols-2 gap-2 sm:grid-cols-2 sm:gap-3 lg:grid-cols-4 ${showFilters ? "" : "hidden sm:grid"}`}>
                   <label className="text-xs font-bold text-slate-600">Province
-                    <select value={province} onChange={(e) => { setProvince(e.target.value); setCity(""); }} className="mt-2 w-full rounded-xl border border-slate-200 bg-white px-3 py-3 text-sm font-medium text-slate-700 outline-none focus:border-[#29ABE2]">
+                    <select value={province} onChange={(e) => { setProvince(e.target.value); setCity(""); }} className="mt-2 min-h-12 w-full rounded-xl border border-slate-200 bg-white px-2 py-3 text-sm font-medium text-slate-700 outline-none focus:border-[#29ABE2] sm:px-3">
                       <option value="">All provinces</option>{provinces.map((v) => <option key={v}>{v}</option>)}
                     </select>
                   </label>
@@ -365,7 +373,7 @@ export default function ScholarshipDirectory() {
                     </select>
                   </label>
                 </div>
-                <div className="mt-4 flex flex-col gap-3 border-t border-slate-200 pt-4 md:flex-row md:items-center md:justify-between">
+                <div className={`mt-4 flex flex-col gap-3 border-t border-slate-200 pt-4 md:flex-row md:items-center md:justify-between ${showFilters ? "" : "hidden sm:flex"}`}>
                   <div className="flex flex-wrap items-center gap-x-4 gap-y-2">
                     <span className="text-xs font-bold text-slate-500">University classification</span>
                     {tiers.map((tier) => (
@@ -395,16 +403,16 @@ export default function ScholarshipDirectory() {
                 <div className="mt-6 space-y-3">{Array.from({ length: 5 }).map((_, i) => <div key={i} className="h-24 animate-pulse rounded-2xl bg-slate-100" />)}</div>
               ) : (
                 <>
-                  <div className="mt-5 space-y-3">
+                  <div className="mt-4 space-y-3 sm:mt-5">
                     {visible.map((u) => {
                       const isOpen = expanded.includes(u.code);
                       return (
                         <article key={u.code} className="overflow-hidden rounded-2xl border border-slate-200 bg-white transition hover:border-[#29ABE2]/60 hover:shadow-md">
                           <button type="button" onClick={() => toggleExpanded(u.code)} aria-expanded={isOpen}
-                            className="flex w-full flex-col gap-3 p-4 text-left sm:flex-row sm:items-center sm:p-5">
-                            <div className="grid h-12 w-12 shrink-0 place-items-center rounded-xl bg-[#EEF4FF] text-[#1B3A6B]"><GraduationCap className="h-6 w-6" /></div>
+                            className="flex w-full flex-col gap-3 p-3.5 text-left sm:flex-row sm:items-center sm:p-5">
+                            <div className="grid h-11 w-11 shrink-0 place-items-center rounded-xl bg-[#EEF4FF] text-[#1B3A6B] sm:h-12 sm:w-12"><GraduationCap className="h-6 w-6" /></div>
                             <div className="min-w-0 flex-1">
-                              <h3 className="font-extrabold text-[#1B3A6B]">{u.name}</h3>
+                              <h3 className="text-sm font-extrabold leading-5 text-[#1B3A6B] sm:text-base">{u.name}</h3>
                               <div className="mt-1 flex flex-wrap items-center gap-x-3 gap-y-1 text-xs text-slate-500">
                                 <span className="inline-flex items-center gap-1"><MapPin className="h-3.5 w-3.5" />{u.city}, {u.province}</span>
                                 <span>Agency code: {u.code}</span>
@@ -442,10 +450,10 @@ export default function ScholarshipDirectory() {
                     {!visible.length && <div className="rounded-2xl border border-dashed border-slate-300 bg-slate-50 px-6 py-14 text-center"><Search className="mx-auto h-9 w-9 text-slate-300" /><h3 className="mt-3 font-black text-[#1B3A6B]">No matching universities found</h3><p className="mt-1 text-sm text-slate-500">Try another keyword or clear one or more filters.</p><button onClick={clearFilters} className="mt-4 rounded-lg bg-[#1B3A6B] px-4 py-2 text-xs font-bold text-white">Clear all filters</button></div>}
                   </div>
                   {filtered.length > PAGE_SIZE && (
-                    <div className="mt-7 flex items-center justify-center gap-4">
+                    <div className="mt-7 flex flex-wrap items-center justify-center gap-2 sm:gap-4">
                       <button type="button" disabled={page === 1} onClick={() => { setPage((p) => Math.max(1, p - 1)); document.getElementById("university-directory")?.scrollIntoView({ behavior: "smooth" }); }}
-                        className="inline-flex min-h-12 items-center gap-2 rounded-xl border border-slate-200 bg-white px-6 py-3.5 text-sm font-extrabold text-slate-700 shadow-sm transition hover:border-[#29ABE2] hover:text-[#1B3A6B] disabled:cursor-not-allowed disabled:opacity-40"><ChevronLeft className="h-4 w-4" /> Previous</button>
-                      <span className="rounded-xl bg-[#EEF4FF] px-5 py-3.5 text-sm font-black text-[#1B3A6B]">Page {page} of {totalPages}</span>
+                        className="inline-flex min-h-12 items-center gap-1.5 rounded-xl border border-slate-200 bg-white px-3 py-3 text-xs font-extrabold text-slate-700 shadow-sm transition hover:border-[#29ABE2] hover:text-[#1B3A6B] disabled:cursor-not-allowed disabled:opacity-40 sm:gap-2 sm:px-6 sm:py-3.5 sm:text-sm"><ChevronLeft className="h-4 w-4" /> Previous</button>
+                      <span className="rounded-xl bg-[#EEF4FF] px-3 py-3 text-xs font-black text-[#1B3A6B] sm:px-5 sm:py-3.5 sm:text-sm">Page {page} of {totalPages}</span>
                       <button type="button" disabled={page === totalPages} onClick={() => { setPage((p) => Math.min(totalPages, p + 1)); document.getElementById("university-directory")?.scrollIntoView({ behavior: "smooth" }); }}
                         className="inline-flex min-h-12 items-center gap-2 rounded-xl border border-slate-200 bg-white px-6 py-3.5 text-sm font-extrabold text-slate-700 shadow-sm transition hover:border-[#29ABE2] hover:text-[#1B3A6B] disabled:cursor-not-allowed disabled:opacity-40">Next <ChevronRight className="h-4 w-4" /></button>
                     </div>
