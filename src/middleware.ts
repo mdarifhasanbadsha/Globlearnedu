@@ -10,6 +10,7 @@ const publicPaths = [
   "/universities",
   "/programs",
   "/scholarships",
+  "/CSC-Scholarship",
   "/compare",
   "/track",
   "/refer-and-earn",
