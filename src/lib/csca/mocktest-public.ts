@@ -14,9 +14,9 @@ export const MOCK_TEST_NUMBERS = Array.from({ length: 20 }, (_, index) => index 
  * are not needed. This file contains no questions, answers, or explanations.
  */
 export const RELEASED_MOCKS: Record<MockSubject, number[]> = {
- mathematics: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10],
- physics: [],
- chemistry: [],
+ mathematics: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11],
+ physics: [1],
+ chemistry: [1],
 };
 
 export function isValidMockSubject(v:string): v is MockSubject { return v==="mathematics"||v==="physics"||v==="chemistry"; }

@@ -21,7 +21,7 @@ const faqs = [
   },
   {
     q: "Is this an official CSCA mock test or a real past paper?",
-    a: "No. The released Mathematics mock tests are original practice papers prepared for this collection. It is not an official CSCA paper, a past paper released by the exam organiser, or endorsed by the China Scholarship Council. It is designed for independent exam-style practice."
+    a: "GL Education’s mock-test platform is an independent practice resource. Three tests carry the “Nov 2026 Real Question” label based on the November 2026 source files supplied for those tests; the label does not imply official endorsement or verification by the exam organiser."
   },
   {
     q: "How many questions and how much time are in Mathematics Mock Test 1?",
@@ -49,7 +49,7 @@ const faqs = [
   },
   {
     q: "Are these official CSCA exam questions?",
-    a: "No. The released Mathematics mock tests are original practice papers for this collection. It is written to support preparation and should not be represented as a leaked, official or recalled CSCA paper."
+    a: "The three tests marked “Nov 2026 Real Question” are identified according to the November 2026 source files supplied for those tests. This label does not mean the platform is official or that the exam organiser has endorsed or verified the papers."
   },
   {
     q: "How should I prepare with a CSCA practice test?",
@@ -113,21 +113,21 @@ const featureSlides = [
     title: "Official Mathematics syllabus",
     description: "The official syllabus covers Sets & Inequalities; Functions; Geometry & Algebra; and Probability & Statistics. Topics include set operations and quadratic/rational inequalities; function properties and elementary functions; arithmetic/geometric sequences and introductory calculus; analytic geometry, vectors, complex numbers, space geometry, probability, mean, variance and normal distribution.",
     stats: commonSubjectStats,
-    detail: `Based on the official 2025 CSCA Mathematics syllabus. ${RELEASED_MOCKS.mathematics.length} of 20 planned Mathematics practice sets are currently released. All GL Education papers are independent practice resources, not official or past CSCA papers.`
+    detail: `Based on the official 2025 CSCA Mathematics syllabus. ${RELEASED_MOCKS.mathematics.length} of 20 planned Mathematics practice sets are currently released. All GL Education papers are independent practice resources. Three user-supplied November 2026 sets carry the separate “Nov 2026 Real Question” label; this does not imply official endorsement.`
   },
   {
-    eyebrow: "PHYSICS · NO MOCK TEST RELEASED YET",
+    eyebrow: `PHYSICS · ${RELEASED_MOCKS.physics.length} OF 20 MOCK TESTS RELEASED`,
     title: "Official Physics syllabus",
     description: "The official syllabus covers Mechanics; Electromagnetism; Thermodynamics; Optics; and Modern Physics. Topics include kinematics, Newton’s laws, momentum, work and energy, circular motion, oscillations and waves; electrostatics, circuits, magnetic forces and induction; gas kinetic theory and the first law; reflection/refraction, interference/diffraction; photoelectric effect, atomic structure and nuclear physics.",
     stats: commonSubjectStats,
-    detail: "Based on the official 2025 CSCA Physics syllabus. GL Education Physics mock tests are still being prepared; no test is available yet."
+    detail: `Based on the official 2025 CSCA Physics syllabus. ${RELEASED_MOCKS.physics.length} of 20 planned Physics practice sets are currently released.`
   },
   {
-    eyebrow: "CHEMISTRY · NO MOCK TEST RELEASED YET",
+    eyebrow: `CHEMISTRY · ${RELEASED_MOCKS.chemistry.length} OF 20 MOCK TESTS RELEASED`,
     title: "Official Chemistry syllabus",
     description: "The official syllabus covers Basic Chemical Concepts & Calculations; Properties & Reactions of Substances; Chemical Theories & Laws; and Chemical Experiments & Applications. Topics include matter, equations, concentration, pH and ideal-gas calculations; inorganic/organic substances, redox and ionic reactions; atomic structure, periodic law, bonding, kinetics/equilibrium and electrolyte solutions; laboratory methods, gases, purification and industrial processes.",
     stats: commonSubjectStats,
-    detail: "Based on the official 2025 CSCA Chemistry syllabus. GL Education Chemistry mock tests are still being prepared; no test is available yet."
+    detail: `Based on the official 2025 CSCA Chemistry syllabus. ${RELEASED_MOCKS.chemistry.length} of 20 planned Chemistry practice sets are currently released.`
   },
   {
     eyebrow: "HOW MOCK TESTS WORK",
