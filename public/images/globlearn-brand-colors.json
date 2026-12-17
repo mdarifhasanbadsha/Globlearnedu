@@ -15,7 +15,7 @@
           255
         ],
         "role": "stage",
-        "share": "40%",
+        "share": "30%",
         "use": "Default background, cards, thumbnails, space"
       },
       "china_red": {
@@ -26,7 +26,7 @@
           28
         ],
         "role": "energy",
-        "share": "20%",
+        "share": "23%",
         "use": "CTA, headline emphasis, seal, ribbon. Always flat - never gradient."
       },
       "royal": {
@@ -37,7 +37,7 @@
           176
         ],
         "role": "brand (logo blue)",
-        "share": "19%",
+        "share": "23%",
         "use": "Headlines, buttons, links"
       },
       "azure": {
@@ -48,7 +48,7 @@
           240
         ],
         "role": "brand bright (logo blue)",
-        "share": "12%",
+        "share": "15%",
         "use": "Highlight shapes, icons, one accent stroke"
       }
     },
@@ -133,10 +133,10 @@
     }
   },
   "ratio": {
-    "white": 40,
-    "royal": 19,
-    "china_red": 20,
-    "azure": 12,
+    "white": 30,
+    "royal": 23,
+    "china_red": 23,
+    "azure": 15,
     "ice_blue": 5,
     "champagne_gold": 2,
     "sky_wash": 2
@@ -200,5 +200,5 @@
     "Gold 2px rule under the headline, 60-80px",
     "Bright, natural photo inside a rounded white frame"
   ],
-  "ratio_note": "v3: white 40% (15% less than 47%), blue 31% (royal 19 + azure 12, +15%), red 20% (+18%)"
+  "ratio_note": "v4: white 30%, blue 38% (royal 23 + azure 15), red 23% - colour-led design"
 }
