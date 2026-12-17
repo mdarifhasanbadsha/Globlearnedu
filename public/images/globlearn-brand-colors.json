@@ -9,79 +9,123 @@
     "primary": {
       "white": {
         "hex": "#FFFFFF",
-        "rgb": [255, 255, 255],
+        "rgb": [
+          255,
+          255,
+          255
+        ],
         "role": "stage",
-        "share": "55%",
+        "share": "47%",
         "use": "Default background, cards, thumbnails, space"
       },
       "china_red": {
         "hex": "#C4161C",
-        "rgb": [196, 22, 28],
+        "rgb": [
+          196,
+          22,
+          28
+        ],
         "role": "energy",
-        "share": "14%",
+        "share": "17%",
         "use": "CTA, headline emphasis, seal, ribbon. Always flat - never gradient."
       },
       "royal": {
         "hex": "#1030B0",
-        "rgb": [16, 48, 176],
+        "rgb": [
+          16,
+          48,
+          176
+        ],
         "role": "brand (logo blue)",
-        "share": "14%",
+        "share": "17%",
         "use": "Headlines, buttons, links"
       },
       "azure": {
         "hex": "#1080F0",
-        "rgb": [16, 128, 240],
+        "rgb": [
+          16,
+          128,
+          240
+        ],
         "role": "brand bright (logo blue)",
-        "share": "8%",
+        "share": "10%",
         "use": "Highlight shapes, icons, one accent stroke"
       }
     },
     "secondary": {
       "ice_blue": {
         "hex": "#F2F7FE",
-        "rgb": [242, 247, 254],
+        "rgb": [
+          242,
+          247,
+          254
+        ],
         "role": "tint surface",
         "share": "5%",
         "use": "Alternate sections, form fields, card fills"
       },
       "sky_wash": {
         "hex": "#DCEBFF",
-        "rgb": [220, 235, 255],
+        "rgb": [
+          220,
+          235,
+          255
+        ],
         "role": "soft shape",
         "share": "2%",
         "use": "Big soft shapes behind content, badges"
       },
       "champagne_gold": {
         "hex": "#C6A15B",
-        "rgb": [198, 161, 91],
+        "rgb": [
+          198,
+          161,
+          91
+        ],
         "role": "premium",
         "share": "2%",
         "use": "1px hairlines, award badges, certificate corners. Cap at ~2%."
       },
       "navy": {
         "hex": "#0A1F44",
-        "rgb": [10, 31, 68],
+        "rgb": [
+          10,
+          31,
+          68
+        ],
         "role": "display text",
         "share": "text only",
         "use": "Large serif headlines only - never backgrounds"
       },
       "ink": {
         "hex": "#121826",
-        "rgb": [18, 24, 38],
+        "rgb": [
+          18,
+          24,
+          38
+        ],
         "role": "body text",
         "share": "text",
         "use": "Paragraph text"
       },
       "slate": {
         "hex": "#5B6577",
-        "rgb": [91, 101, 119],
+        "rgb": [
+          91,
+          101,
+          119
+        ],
         "role": "secondary text",
         "share": "text",
         "use": "Captions, meta"
       },
       "hairline": {
         "hex": "#DDE3EC",
-        "rgb": [221, 227, 236],
+        "rgb": [
+          221,
+          227,
+          236
+        ],
         "role": "border",
         "share": "text",
         "use": "Dividers, card outlines"
@@ -89,10 +133,10 @@
     }
   },
   "ratio": {
-    "white": 55,
-    "royal": 14,
-    "china_red": 14,
-    "azure": 8,
+    "white": 47,
+    "royal": 17,
+    "china_red": 17,
+    "azure": 10,
     "ice_blue": 5,
     "champagne_gold": 2,
     "sky_wash": 2
@@ -109,12 +153,22 @@
   },
   "typography": {
     "display": {
-      "latin": ["Fraunces", "Playfair Display"],
-      "chinese": ["Noto Serif SC"]
+      "latin": [
+        "Fraunces",
+        "Playfair Display"
+      ],
+      "chinese": [
+        "Noto Serif SC"
+      ]
     },
     "body": {
-      "latin": ["Inter", "Manrope"],
-      "chinese": ["Noto Sans SC"]
+      "latin": [
+        "Inter",
+        "Manrope"
+      ],
+      "chinese": [
+        "Noto Sans SC"
+      ]
     },
     "rule": "One serif weight for headlines, one sans family for everything else. Never three fonts."
   },
@@ -145,5 +199,6 @@
     "One Azure shape behind or beside the headline",
     "Gold 2px rule under the headline, 60-80px",
     "Bright, natural photo inside a rounded white frame"
-  ]
+  ],
+  "ratio_note": "Red and blue raised ~20% vs v1: red 14→17%, blue (royal+azure) 22→27%; white 55→47% to make room."
 }
