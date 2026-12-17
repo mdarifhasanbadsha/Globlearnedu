@@ -31,7 +31,6 @@ Everything else — layout, type, colour, hierarchy — the agent decides using 
 | **This system — MD** | https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/globlearn-thumbnail-system.md |
 | **This system — JSON** | https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/globlearn-thumbnail-spec.json |
 | **Layout template — PNG** | https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/globlearn-thumbnail-template.png |
-| **Sample output — PNG** | https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/globlearn-thumbnail-example.png |
 
 ---
 
