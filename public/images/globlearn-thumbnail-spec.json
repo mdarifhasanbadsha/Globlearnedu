@@ -10,7 +10,10 @@
     "colors_css": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/globlearn-brand-tokens.css",
     "color_board": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/globlearn-brand-board.png",
     "thumbnail_brief_md": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/globlearn-thumbnail-system.md",
-    "thumbnail_brief_json": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/globlearn-thumbnail-spec.json"
+    "thumbnail_brief_json": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/globlearn-thumbnail-spec.json",
+    "reference_index": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/references/index.json",
+    "reference_gallery": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/references/index.html",
+    "reference_zip": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/references/reels-reference-all-220.zip"
   },
   "canvas": {
     "aspect": "9:16",
@@ -74,6 +77,19 @@
     {"id": "13", "name": "Study in China Info & Tips", "feature": ["the question", "3-5 points", "one red highlight"]}
   ],
   "auto_category": "infer from TOPIC + INFO when CATEGORY is empty",
+  "reference_library": {
+    "index_url": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/references/index.json",
+    "total": 220,
+    "source": "ChinaEdu Bangladesh (120) + AR Education (100)",
+    "how_to_use": [
+      "pick the category matching the video topic",
+      "fetch 1-3 samples from that category's samples list",
+      "study composition, hierarchy, typography, colour use — then design your own",
+      "INSPIRATION ONLY — never copy logos, student faces, names or exact text",
+      "never republish the sample images",
+      "prefer a different sample each time; vary composition per the variety rule"
+    ]
+  },
   "photo_direction": [
     "bright and natural, no dark or heavy tinted grade",
     "people: face unobstructed and large (>= 35% of frame height), eye-line upper third",

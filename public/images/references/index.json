@@ -1,0 +1,1044 @@
+{
+ "library": "GL Education — Reels Thumbnail Reference Library",
+ "source": "ChinaEdu Bangladesh (120) + AR Education (100) — 220 categorized thumbnails",
+ "total": 220,
+ "links": {
+  "viewer": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/references/index.html",
+  "zip": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/references/reels-reference-all-220.zip",
+  "zip_note": "zip is stored one level up if not present here"
+ },
+ "categories": [
+  {
+   "no": "01",
+   "key": "scholarship-funding",
+   "name": "Scholarship & Funding",
+   "desc": "Scholarship offers, 100% scholarship, tuition/fee breakdown",
+   "design_cues": "Big '100% Scholarship' badge, red/gold, bold typographic hierarchy, fee tables",
+   "folder": "01_scholarship-funding",
+   "count": 6,
+   "samples": [
+    {
+     "id": "AR-045",
+     "url": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/references/01_scholarship-funding/AR_045_1447315874162685.jpg"
+    },
+    {
+     "id": "CE-025",
+     "url": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/references/01_scholarship-funding/CE_025_2431222917617515.jpg"
+    },
+    {
+     "id": "CE-027",
+     "url": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/references/01_scholarship-funding/CE_027_1184944334485747.jpg"
+    },
+    {
+     "id": "CE-032",
+     "url": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/references/01_scholarship-funding/CE_032_1844777359992903.jpg"
+    },
+    {
+     "id": "CE-106",
+     "url": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/references/01_scholarship-funding/CE_106_1579973190262660.jpg"
+    },
+    {
+     "id": "CE-112",
+     "url": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/references/01_scholarship-funding/CE_112_1601561261676029.jpg"
+    }
+   ]
+  },
+  {
+   "no": "02",
+   "key": "intake-deadlines",
+   "name": "Intake & Deadlines",
+   "desc": "March/September intake, last call, applications open",
+   "design_cues": "LAST CALL urgency, date ranges, clocks, limited seats, red banner + countdown",
+   "folder": "02_intake-deadlines",
+   "count": 14,
+   "samples": [
+    {
+     "id": "AR-004",
+     "url": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/references/02_intake-deadlines/AR_004_1214218961270463.jpg"
+    },
+    {
+     "id": "AR-011",
+     "url": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/references/02_intake-deadlines/AR_011_1129813809864679.jpg"
+    },
+    {
+     "id": "AR-013",
+     "url": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/references/02_intake-deadlines/AR_013_1793891085029989.jpg"
+    },
+    {
+     "id": "CE-006",
+     "url": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/references/02_intake-deadlines/CE_006_1712163403857687.jpg"
+    },
+    {
+     "id": "CE-009",
+     "url": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/references/02_intake-deadlines/CE_009_29276224935337518.jpg"
+    },
+    {
+     "id": "CE-010",
+     "url": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/references/02_intake-deadlines/CE_010_1131824519697151.jpg"
+    },
+    {
+     "id": "CE-011",
+     "url": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/references/02_intake-deadlines/CE_011_1883595299740512.jpg"
+    },
+    {
+     "id": "CE-019",
+     "url": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/references/02_intake-deadlines/CE_019_1173911555184234.jpg"
+    },
+    {
+     "id": "CE-021",
+     "url": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/references/02_intake-deadlines/CE_021_1175839578159400.jpg"
+    },
+    {
+     "id": "CE-040",
+     "url": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/references/02_intake-deadlines/CE_040_2556896741467799.jpg"
+    },
+    {
+     "id": "CE-085",
+     "url": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/references/02_intake-deadlines/CE_085_1718689589430088.jpg"
+    },
+    {
+     "id": "CE-115",
+     "url": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/references/02_intake-deadlines/CE_115_1377429730604227.jpg"
+    },
+    {
+     "id": "CE-116",
+     "url": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/references/02_intake-deadlines/CE_116_934382199056852.jpg"
+    },
+    {
+     "id": "CE-117",
+     "url": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/references/02_intake-deadlines/CE_117_1367373365519005.jpg"
+    }
+   ]
+  },
+  {
+   "no": "03",
+   "key": "csca-exam-prep",
+   "name": "CSCA & Exam Prep",
+   "desc": "CSCA exam, exam dates, free classes, online course",
+   "design_cues": "Exam date callout, FREE stamp, icon facts, step lists, laptop/monitor mockups",
+   "folder": "03_csca-exam-prep",
+   "count": 9,
+   "samples": [
+    {
+     "id": "AR-034",
+     "url": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/references/03_csca-exam-prep/AR_034_1289622096623145.jpg"
+    },
+    {
+     "id": "AR-049",
+     "url": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/references/03_csca-exam-prep/AR_049_2015276902477549.jpg"
+    },
+    {
+     "id": "CE-001",
+     "url": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/references/03_csca-exam-prep/CE_001_1297332785860763.jpg"
+    },
+    {
+     "id": "CE-012",
+     "url": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/references/03_csca-exam-prep/CE_012_29207385372265715.jpg"
+    },
+    {
+     "id": "CE-022",
+     "url": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/references/03_csca-exam-prep/CE_022_1597409082424416.jpg"
+    },
+    {
+     "id": "CE-037",
+     "url": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/references/03_csca-exam-prep/CE_037_971516538988206.jpg"
+    },
+    {
+     "id": "CE-079",
+     "url": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/references/03_csca-exam-prep/CE_079_1631165788593737.jpg"
+    },
+    {
+     "id": "CE-087",
+     "url": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/references/03_csca-exam-prep/CE_087_4691244914442703.jpg"
+    },
+    {
+     "id": "CE-098",
+     "url": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/references/03_csca-exam-prep/CE_098_2043058969652885.jpg"
+    }
+   ]
+  },
+  {
+   "no": "04",
+   "key": "visa-success",
+   "name": "Visa Success & Stories",
+   "desc": "Visa success stories, visa done, visa rejection, embassy visa",
+   "design_cues": "Student photo + grant letter, red success ribbon, flags, 'Alhamdulillah' trust language",
+   "folder": "04_visa-success",
+   "count": 17,
+   "samples": [
+    {
+     "id": "AR-026",
+     "url": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/references/04_visa-success/AR_026_1114210588061280.jpg"
+    },
+    {
+     "id": "AR-067",
+     "url": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/references/04_visa-success/AR_067_1614353203592443.jpg"
+    },
+    {
+     "id": "AR-069",
+     "url": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/references/04_visa-success/AR_069_1931758104168082.jpg"
+    },
+    {
+     "id": "AR-072",
+     "url": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/references/04_visa-success/AR_072_3641873069302557.jpg"
+    },
+    {
+     "id": "AR-078",
+     "url": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/references/04_visa-success/AR_078_1477530477745312.jpg"
+    },
+    {
+     "id": "AR-085",
+     "url": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/references/04_visa-success/AR_085_865857093263746.jpg"
+    },
+    {
+     "id": "AR-089",
+     "url": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/references/04_visa-success/AR_089_1748387302997836.jpg"
+    },
+    {
+     "id": "CE-003",
+     "url": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/references/04_visa-success/CE_003_1540494516960664.jpg"
+    },
+    {
+     "id": "CE-034",
+     "url": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/references/04_visa-success/CE_034_1066213276434639.jpg"
+    },
+    {
+     "id": "CE-048",
+     "url": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/references/04_visa-success/CE_048_3779266178879436.jpg"
+    },
+    {
+     "id": "CE-049",
+     "url": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/references/04_visa-success/CE_049_1731670507901920.jpg"
+    },
+    {
+     "id": "CE-051",
+     "url": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/references/04_visa-success/CE_051_1475859794440430.jpg"
+    },
+    {
+     "id": "CE-052",
+     "url": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/references/04_visa-success/CE_052_978149352000805.jpg"
+    },
+    {
+     "id": "CE-053",
+     "url": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/references/04_visa-success/CE_053_1384910046750676.jpg"
+    },
+    {
+     "id": "CE-059",
+     "url": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/references/04_visa-success/CE_059_942416811959927.jpg"
+    },
+    {
+     "id": "CE-080",
+     "url": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/references/04_visa-success/CE_080_1428328422842327.jpg"
+    },
+    {
+     "id": "CE-092",
+     "url": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/references/04_visa-success/CE_092_1102212872328807.jpg"
+    }
+   ]
+  },
+  {
+   "no": "05",
+   "key": "admission-offers",
+   "name": "Admission Offers & Letters",
+   "desc": "Admission success, pre-admission, offer letters",
+   "design_cues": "Student holding letter, letter mockup, admission success banner, university logo",
+   "folder": "05_admission-offers",
+   "count": 4,
+   "samples": [
+    {
+     "id": "CE-016",
+     "url": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/references/05_admission-offers/CE_016_1543500477605161.jpg"
+    },
+    {
+     "id": "CE-018",
+     "url": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/references/05_admission-offers/CE_018_29434539692852173.jpg"
+    },
+    {
+     "id": "CE-041",
+     "url": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/references/05_admission-offers/CE_041_1007976478242458.jpg"
+    },
+    {
+     "id": "CE-114",
+     "url": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/references/05_admission-offers/CE_114_1302832788425476.jpg"
+    }
+   ]
+  },
+  {
+   "no": "06",
+   "key": "university-spotlight",
+   "name": "University Spotlights",
+   "desc": "Specific university profile, ranking, fees, campus",
+   "design_cues": "Campus hero photo, ranking badge (QS), tuition table, logo lockup, intake tag",
+   "folder": "06_university-spotlight",
+   "count": 34,
+   "samples": [
+    {
+     "id": "AR-007",
+     "url": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/references/06_university-spotlight/AR_007_1880355049818719.jpg"
+    },
+    {
+     "id": "AR-008",
+     "url": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/references/06_university-spotlight/AR_008_1155105083996690.jpg"
+    },
+    {
+     "id": "AR-028",
+     "url": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/references/06_university-spotlight/AR_028_2058315402239667.jpg"
+    },
+    {
+     "id": "AR-033",
+     "url": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/references/06_university-spotlight/AR_033_1451568243604166.jpg"
+    },
+    {
+     "id": "AR-042",
+     "url": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/references/06_university-spotlight/AR_042_1820578482726092.jpg"
+    },
+    {
+     "id": "AR-046",
+     "url": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/references/06_university-spotlight/AR_046_1104354475890888.jpg"
+    },
+    {
+     "id": "AR-052",
+     "url": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/references/06_university-spotlight/AR_052_895083307019095.jpg"
+    },
+    {
+     "id": "AR-059",
+     "url": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/references/06_university-spotlight/AR_059_3702797866525906.jpg"
+    },
+    {
+     "id": "AR-061",
+     "url": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/references/06_university-spotlight/AR_061_942241015009098.jpg"
+    },
+    {
+     "id": "CE-014",
+     "url": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/references/06_university-spotlight/CE_014_1063357593447883.jpg"
+    },
+    {
+     "id": "CE-015",
+     "url": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/references/06_university-spotlight/CE_015_2610396032774182.jpg"
+    },
+    {
+     "id": "CE-023",
+     "url": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/references/06_university-spotlight/CE_023_898496063319665.jpg"
+    },
+    {
+     "id": "CE-024",
+     "url": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/references/06_university-spotlight/CE_024_1529636002342831.jpg"
+    },
+    {
+     "id": "CE-028",
+     "url": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/references/06_university-spotlight/CE_028_1419633693586212.jpg"
+    },
+    {
+     "id": "CE-029",
+     "url": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/references/06_university-spotlight/CE_029_1773970447021488.jpg"
+    },
+    {
+     "id": "CE-030",
+     "url": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/references/06_university-spotlight/CE_030_1801657267555740.jpg"
+    },
+    {
+     "id": "CE-031",
+     "url": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/references/06_university-spotlight/CE_031_1878614506823767.jpg"
+    },
+    {
+     "id": "CE-033",
+     "url": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/references/06_university-spotlight/CE_033_1711614927258354.jpg"
+    },
+    {
+     "id": "CE-036",
+     "url": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/references/06_university-spotlight/CE_036_1479388004112915.jpg"
+    },
+    {
+     "id": "CE-039",
+     "url": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/references/06_university-spotlight/CE_039_1784797499242223.jpg"
+    },
+    {
+     "id": "CE-045",
+     "url": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/references/06_university-spotlight/CE_045_1671524301279386.jpg"
+    },
+    {
+     "id": "CE-061",
+     "url": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/references/06_university-spotlight/CE_061_1638098424515891.jpg"
+    },
+    {
+     "id": "CE-064",
+     "url": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/references/06_university-spotlight/CE_064_1982830555919955.jpg"
+    },
+    {
+     "id": "CE-068",
+     "url": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/references/06_university-spotlight/CE_068_1113464071023051.jpg"
+    },
+    {
+     "id": "CE-078",
+     "url": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/references/06_university-spotlight/CE_078_1590743222750992.jpg"
+    },
+    {
+     "id": "CE-084",
+     "url": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/references/06_university-spotlight/CE_084_2308333373277083.jpg"
+    },
+    {
+     "id": "CE-086",
+     "url": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/references/06_university-spotlight/CE_086_1562393915106596.jpg"
+    },
+    {
+     "id": "CE-089",
+     "url": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/references/06_university-spotlight/CE_089_1946896702941438.jpg"
+    },
+    {
+     "id": "CE-090",
+     "url": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/references/06_university-spotlight/CE_090_901330426174471.jpg"
+    },
+    {
+     "id": "CE-100",
+     "url": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/references/06_university-spotlight/CE_100_1732292928060718.jpg"
+    },
+    {
+     "id": "CE-104",
+     "url": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/references/06_university-spotlight/CE_104_1501980505028595.jpg"
+    },
+    {
+     "id": "CE-105",
+     "url": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/references/06_university-spotlight/CE_105_1044219335262351.jpg"
+    },
+    {
+     "id": "CE-110",
+     "url": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/references/06_university-spotlight/CE_110_2325993884809903.jpg"
+    },
+    {
+     "id": "CE-111",
+     "url": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/references/06_university-spotlight/CE_111_1666679355133469.jpg"
+    }
+   ]
+  },
+  {
+   "no": "07",
+   "key": "programs-majors",
+   "name": "Programs & Majors",
+   "desc": "MBBS/BDS, engineering, AI, bachelor, foundation, language, diploma",
+   "design_cues": "Subject imagery (plane/medical/robot), program list, career icons, eligibility chips",
+   "folder": "07_programs-majors",
+   "count": 19,
+   "samples": [
+    {
+     "id": "AR-001",
+     "url": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/references/07_programs-majors/AR_001_1183073666662349.jpg"
+    },
+    {
+     "id": "AR-014",
+     "url": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/references/07_programs-majors/AR_014_1391173892943577.jpg"
+    },
+    {
+     "id": "AR-019",
+     "url": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/references/07_programs-majors/AR_019_987350797363554.jpg"
+    },
+    {
+     "id": "AR-021",
+     "url": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/references/07_programs-majors/AR_021_1644174660512376.jpg"
+    },
+    {
+     "id": "AR-023",
+     "url": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/references/07_programs-majors/AR_023_1667393074955787.jpg"
+    },
+    {
+     "id": "AR-025",
+     "url": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/references/07_programs-majors/AR_025_1459311589510216.jpg"
+    },
+    {
+     "id": "AR-029",
+     "url": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/references/07_programs-majors/AR_029_1084914071215068.jpg"
+    },
+    {
+     "id": "AR-032",
+     "url": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/references/07_programs-majors/AR_032_1052665914452238.jpg"
+    },
+    {
+     "id": "AR-039",
+     "url": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/references/07_programs-majors/AR_039_922660420708047.jpg"
+    },
+    {
+     "id": "AR-053",
+     "url": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/references/07_programs-majors/AR_053_1551438422964194.jpg"
+    },
+    {
+     "id": "AR-063",
+     "url": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/references/07_programs-majors/AR_063_1777310950135619.jpg"
+    },
+    {
+     "id": "AR-087",
+     "url": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/references/07_programs-majors/AR_087_1511211390746673.jpg"
+    },
+    {
+     "id": "CE-004",
+     "url": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/references/07_programs-majors/CE_004_1958028935560686.jpg"
+    },
+    {
+     "id": "CE-007",
+     "url": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/references/07_programs-majors/CE_007_1174048944999756.jpg"
+    },
+    {
+     "id": "CE-008",
+     "url": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/references/07_programs-majors/CE_008_3022852981398973.jpg"
+    },
+    {
+     "id": "CE-020",
+     "url": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/references/07_programs-majors/CE_020_1557187369555069.jpg"
+    },
+    {
+     "id": "CE-026",
+     "url": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/references/07_programs-majors/CE_026_1474649121457175.jpg"
+    },
+    {
+     "id": "CE-038",
+     "url": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/references/07_programs-majors/CE_038_2138829750356541.jpg"
+    },
+    {
+     "id": "CE-050",
+     "url": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/references/07_programs-majors/CE_050_1410009397955986.jpg"
+    }
+   ]
+  },
+  {
+   "no": "08",
+   "key": "student-journey-airport",
+   "name": "Student Journey & Airport",
+   "desc": "Airport pickup/drop, arrival, departure, student groups",
+   "design_cues": "Group photo at airport, route + flight graphics, 'Successfully Arrived', suitcase icon",
+   "folder": "08_student-journey-airport",
+   "count": 25,
+   "samples": [
+    {
+     "id": "AR-047",
+     "url": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/references/08_student-journey-airport/AR_047_1635710914635553.jpg"
+    },
+    {
+     "id": "AR-051",
+     "url": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/references/08_student-journey-airport/AR_051_1351810563447685.jpg"
+    },
+    {
+     "id": "AR-054",
+     "url": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/references/08_student-journey-airport/AR_054_1113637554655882.jpg"
+    },
+    {
+     "id": "AR-055",
+     "url": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/references/08_student-journey-airport/AR_055_1376414924208957.jpg"
+    },
+    {
+     "id": "AR-056",
+     "url": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/references/08_student-journey-airport/AR_056_1065636056270193.jpg"
+    },
+    {
+     "id": "AR-057",
+     "url": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/references/08_student-journey-airport/AR_057_1584044643408891.jpg"
+    },
+    {
+     "id": "AR-058",
+     "url": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/references/08_student-journey-airport/AR_058_973429095783705.jpg"
+    },
+    {
+     "id": "AR-062",
+     "url": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/references/08_student-journey-airport/AR_062_1643204927255861.jpg"
+    },
+    {
+     "id": "AR-064",
+     "url": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/references/08_student-journey-airport/AR_064_2903629749991876.jpg"
+    },
+    {
+     "id": "AR-066",
+     "url": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/references/08_student-journey-airport/AR_066_4385664811578528.jpg"
+    },
+    {
+     "id": "AR-070",
+     "url": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/references/08_student-journey-airport/AR_070_1036826459090342.jpg"
+    },
+    {
+     "id": "AR-071",
+     "url": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/references/08_student-journey-airport/AR_071_1377520774351852.jpg"
+    },
+    {
+     "id": "AR-075",
+     "url": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/references/08_student-journey-airport/AR_075_2814673195564579.jpg"
+    },
+    {
+     "id": "AR-076",
+     "url": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/references/08_student-journey-airport/AR_076_1562811915541393.jpg"
+    },
+    {
+     "id": "AR-081",
+     "url": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/references/08_student-journey-airport/AR_081_4316762291895258.jpg"
+    },
+    {
+     "id": "AR-093",
+     "url": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/references/08_student-journey-airport/AR_093_2445719282537454.jpg"
+    },
+    {
+     "id": "AR-096",
+     "url": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/references/08_student-journey-airport/AR_096_824550407374853.jpg"
+    },
+    {
+     "id": "AR-097",
+     "url": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/references/08_student-journey-airport/AR_097_1278443037764917.jpg"
+    },
+    {
+     "id": "AR-098",
+     "url": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/references/08_student-journey-airport/AR_098_1265445978888766.jpg"
+    },
+    {
+     "id": "AR-099",
+     "url": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/references/08_student-journey-airport/AR_099_1191683679528421.jpg"
+    },
+    {
+     "id": "AR-100",
+     "url": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/references/08_student-journey-airport/AR_100_950079050831913.jpg"
+    },
+    {
+     "id": "CE-043",
+     "url": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/references/08_student-journey-airport/CE_043_1106551412293379.jpg"
+    },
+    {
+     "id": "CE-070",
+     "url": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/references/08_student-journey-airport/CE_070_1717977445956965.jpg"
+    },
+    {
+     "id": "CE-096",
+     "url": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/references/08_student-journey-airport/CE_096_1487657160061644.jpg"
+    },
+    {
+     "id": "CE-097",
+     "url": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/references/08_student-journey-airport/CE_097_1059275430410268.jpg"
+    }
+   ]
+  },
+  {
+   "no": "09",
+   "key": "campus-life",
+   "name": "Campus & Student Life",
+   "desc": "Campus beauty, canteen food, lab, library, facilities",
+   "design_cues": "Bright campus photography, food grids, lab shots, clean caption strips",
+   "folder": "09_campus-life",
+   "count": 11,
+   "samples": [
+    {
+     "id": "AR-003",
+     "url": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/references/09_campus-life/AR_003_1489991233200320.jpg"
+    },
+    {
+     "id": "AR-024",
+     "url": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/references/09_campus-life/AR_024_29073625075635673.jpg"
+    },
+    {
+     "id": "CE-082",
+     "url": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/references/09_campus-life/CE_082_2449709152184954.jpg"
+    },
+    {
+     "id": "CE-094",
+     "url": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/references/09_campus-life/CE_094_1554045243071604.jpg"
+    },
+    {
+     "id": "CE-095",
+     "url": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/references/09_campus-life/CE_095_1385382893662195.jpg"
+    },
+    {
+     "id": "CE-099",
+     "url": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/references/09_campus-life/CE_099_1736176380944192.jpg"
+    },
+    {
+     "id": "CE-102",
+     "url": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/references/09_campus-life/CE_102_1631385608542216.jpg"
+    },
+    {
+     "id": "CE-103",
+     "url": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/references/09_campus-life/CE_103_2279453362612880.jpg"
+    },
+    {
+     "id": "CE-107",
+     "url": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/references/09_campus-life/CE_107_941465458347832.jpg"
+    },
+    {
+     "id": "CE-108",
+     "url": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/references/09_campus-life/CE_108_1386744692879043.jpg"
+    },
+    {
+     "id": "CE-109",
+     "url": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/references/09_campus-life/CE_109_1611579163818059.jpg"
+    }
+   ]
+  },
+  {
+   "no": "10",
+   "key": "events-expos",
+   "name": "Events & Expos",
+   "desc": "Education Expo, Medical Expo, carnival, conference, live sessions",
+   "design_cues": "Event poster: date/time/venue, ticket look, countdown, speaker/guest photos",
+   "folder": "10_events-expos",
+   "count": 44,
+   "samples": [
+    {
+     "id": "AR-002",
+     "url": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/references/10_events-expos/AR_002_1374573938015104.jpg"
+    },
+    {
+     "id": "AR-005",
+     "url": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/references/10_events-expos/AR_005_1437162284854670.jpg"
+    },
+    {
+     "id": "AR-010",
+     "url": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/references/10_events-expos/AR_010_1698125721716405.jpg"
+    },
+    {
+     "id": "AR-012",
+     "url": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/references/10_events-expos/AR_012_5229610910625792.jpg"
+    },
+    {
+     "id": "AR-015",
+     "url": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/references/10_events-expos/AR_015_1543314147628327.jpg"
+    },
+    {
+     "id": "AR-016",
+     "url": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/references/10_events-expos/AR_016_1461779049465647.jpg"
+    },
+    {
+     "id": "AR-017",
+     "url": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/references/10_events-expos/AR_017_1761161491637831.jpg"
+    },
+    {
+     "id": "AR-018",
+     "url": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/references/10_events-expos/AR_018_1881572583029338.jpg"
+    },
+    {
+     "id": "AR-022",
+     "url": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/references/10_events-expos/AR_022_1143298975250343.jpg"
+    },
+    {
+     "id": "AR-035",
+     "url": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/references/10_events-expos/AR_035_1445520297492247.jpg"
+    },
+    {
+     "id": "AR-036",
+     "url": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/references/10_events-expos/AR_036_1419982097015908.jpg"
+    },
+    {
+     "id": "AR-037",
+     "url": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/references/10_events-expos/AR_037_1112384734529700.jpg"
+    },
+    {
+     "id": "AR-038",
+     "url": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/references/10_events-expos/AR_038_1780793103185334.jpg"
+    },
+    {
+     "id": "AR-040",
+     "url": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/references/10_events-expos/AR_040_1412365794387512.jpg"
+    },
+    {
+     "id": "AR-041",
+     "url": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/references/10_events-expos/AR_041_2235640250501889.jpg"
+    },
+    {
+     "id": "AR-043",
+     "url": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/references/10_events-expos/AR_043_1651467489893612.jpg"
+    },
+    {
+     "id": "AR-044",
+     "url": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/references/10_events-expos/AR_044_1090868536975369.jpg"
+    },
+    {
+     "id": "AR-073",
+     "url": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/references/10_events-expos/AR_073_1049000524211315.jpg"
+    },
+    {
+     "id": "AR-088",
+     "url": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/references/10_events-expos/AR_088_945381878550779.jpg"
+    },
+    {
+     "id": "AR-090",
+     "url": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/references/10_events-expos/AR_090_1165566649102715.jpg"
+    },
+    {
+     "id": "CE-035",
+     "url": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/references/10_events-expos/CE_035_2395071521309190.jpg"
+    },
+    {
+     "id": "CE-044",
+     "url": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/references/10_events-expos/CE_044_1811346116838855.jpg"
+    },
+    {
+     "id": "CE-046",
+     "url": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/references/10_events-expos/CE_046_1412336494216931.jpg"
+    },
+    {
+     "id": "CE-054",
+     "url": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/references/10_events-expos/CE_054_983728630754337.jpg"
+    },
+    {
+     "id": "CE-055",
+     "url": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/references/10_events-expos/CE_055_1097510846509972.jpg"
+    },
+    {
+     "id": "CE-056",
+     "url": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/references/10_events-expos/CE_056_1793375578423981.jpg"
+    },
+    {
+     "id": "CE-057",
+     "url": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/references/10_events-expos/CE_057_28378939818472953.jpg"
+    },
+    {
+     "id": "CE-058",
+     "url": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/references/10_events-expos/CE_058_2162261741833999.jpg"
+    },
+    {
+     "id": "CE-060",
+     "url": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/references/10_events-expos/CE_060_1115287517635600.jpg"
+    },
+    {
+     "id": "CE-062",
+     "url": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/references/10_events-expos/CE_062_1161287219704249.jpg"
+    },
+    {
+     "id": "CE-063",
+     "url": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/references/10_events-expos/CE_063_1114278214631151.jpg"
+    },
+    {
+     "id": "CE-065",
+     "url": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/references/10_events-expos/CE_065_2438725083622176.jpg"
+    },
+    {
+     "id": "CE-066",
+     "url": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/references/10_events-expos/CE_066_1620237789748095.jpg"
+    },
+    {
+     "id": "CE-067",
+     "url": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/references/10_events-expos/CE_067_2545271165941963.jpg"
+    },
+    {
+     "id": "CE-069",
+     "url": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/references/10_events-expos/CE_069_2206002600339106.jpg"
+    },
+    {
+     "id": "CE-071",
+     "url": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/references/10_events-expos/CE_071_1646347686927671.jpg"
+    },
+    {
+     "id": "CE-072",
+     "url": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/references/10_events-expos/CE_072_4396574703937550.jpg"
+    },
+    {
+     "id": "CE-073",
+     "url": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/references/10_events-expos/CE_073_1791429978861908.jpg"
+    },
+    {
+     "id": "CE-074",
+     "url": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/references/10_events-expos/CE_074_1427152896017946.jpg"
+    },
+    {
+     "id": "CE-075",
+     "url": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/references/10_events-expos/CE_075_1813314179691546.jpg"
+    },
+    {
+     "id": "CE-076",
+     "url": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/references/10_events-expos/CE_076_2185896075321347.jpg"
+    },
+    {
+     "id": "CE-077",
+     "url": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/references/10_events-expos/CE_077_1115548617719430.jpg"
+    },
+    {
+     "id": "CE-081",
+     "url": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/references/10_events-expos/CE_081_1476047067680517.jpg"
+    },
+    {
+     "id": "CE-083",
+     "url": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/references/10_events-expos/CE_083_1113137184571472.jpg"
+    }
+   ]
+  },
+  {
+   "no": "11",
+   "key": "news-society",
+   "name": "News & Society",
+   "desc": "Wuhan Global Mayors Dialogue, city/major events",
+   "design_cues": "City skyline, global event theme, large numbers, calm blue/red",
+   "folder": "11_news-society",
+   "count": 1,
+   "samples": [
+    {
+     "id": "CE-088",
+     "url": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/references/11_news-society/CE_088_2259292278187375.jpg"
+    }
+   ]
+  },
+  {
+   "no": "12",
+   "key": "brand-consultation",
+   "name": "Brand & Consultation",
+   "desc": "Agency promo, why choose us, book consultation, office, billboard",
+   "design_cues": "Consultant portrait, office photos, 'Book FREE Consultation' CTA, brand message",
+   "folder": "12_brand-consultation",
+   "count": 16,
+   "samples": [
+    {
+     "id": "AR-031",
+     "url": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/references/12_brand-consultation/AR_031_4157831437847822.jpg"
+    },
+    {
+     "id": "AR-048",
+     "url": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/references/12_brand-consultation/AR_048_1427926452610865.jpg"
+    },
+    {
+     "id": "AR-060",
+     "url": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/references/12_brand-consultation/AR_060_948738037655424.jpg"
+    },
+    {
+     "id": "AR-074",
+     "url": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/references/12_brand-consultation/AR_074_1921252832165788.jpg"
+    },
+    {
+     "id": "AR-079",
+     "url": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/references/12_brand-consultation/AR_079_1354985530074489.jpg"
+    },
+    {
+     "id": "AR-086",
+     "url": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/references/12_brand-consultation/AR_086_1417203276884290.jpg"
+    },
+    {
+     "id": "AR-091",
+     "url": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/references/12_brand-consultation/AR_091_1574191564055357.jpg"
+    },
+    {
+     "id": "AR-092",
+     "url": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/references/12_brand-consultation/AR_092_1018350303875051.jpg"
+    },
+    {
+     "id": "CE-013",
+     "url": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/references/12_brand-consultation/CE_013_2249203389310871.jpg"
+    },
+    {
+     "id": "CE-042",
+     "url": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/references/12_brand-consultation/CE_042_1446343120207465.jpg"
+    },
+    {
+     "id": "CE-091",
+     "url": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/references/12_brand-consultation/CE_091_2291950598221951.jpg"
+    },
+    {
+     "id": "CE-093",
+     "url": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/references/12_brand-consultation/CE_093_1572981874575419.jpg"
+    },
+    {
+     "id": "CE-113",
+     "url": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/references/12_brand-consultation/CE_113_1398941222377184.jpg"
+    },
+    {
+     "id": "CE-118",
+     "url": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/references/12_brand-consultation/CE_118_1526595062079095.jpg"
+    },
+    {
+     "id": "CE-119",
+     "url": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/references/12_brand-consultation/CE_119_911447675370232.jpg"
+    },
+    {
+     "id": "CE-120",
+     "url": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/references/12_brand-consultation/CE_120_1717031926271231.jpg"
+    }
+   ]
+  },
+  {
+   "no": "13",
+   "key": "study-in-china-info",
+   "name": "Study in China Info & Tips",
+   "desc": "Why China, eligibility, scholarship info, Q&A, tips, bank money, choosing China",
+   "design_cues": "Text-led layouts, Q&A hooks, checklists, comparison chips, trust numbers",
+   "folder": "13_study-in-china-info",
+   "count": 20,
+   "samples": [
+    {
+     "id": "AR-006",
+     "url": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/references/13_study-in-china-info/AR_006_1698243565017340.jpg"
+    },
+    {
+     "id": "AR-009",
+     "url": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/references/13_study-in-china-info/AR_009_1885647289430039.jpg"
+    },
+    {
+     "id": "AR-020",
+     "url": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/references/13_study-in-china-info/AR_020_1617870813426592.jpg"
+    },
+    {
+     "id": "AR-027",
+     "url": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/references/13_study-in-china-info/AR_027_1790142102214750.jpg"
+    },
+    {
+     "id": "AR-030",
+     "url": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/references/13_study-in-china-info/AR_030_1152420977161541.jpg"
+    },
+    {
+     "id": "AR-050",
+     "url": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/references/13_study-in-china-info/AR_050_1759557188591073.jpg"
+    },
+    {
+     "id": "AR-065",
+     "url": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/references/13_study-in-china-info/AR_065_946156015204230.jpg"
+    },
+    {
+     "id": "AR-068",
+     "url": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/references/13_study-in-china-info/AR_068_928584496269817.jpg"
+    },
+    {
+     "id": "AR-077",
+     "url": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/references/13_study-in-china-info/AR_077_1405166791716658.jpg"
+    },
+    {
+     "id": "AR-080",
+     "url": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/references/13_study-in-china-info/AR_080_2151769318726969.jpg"
+    },
+    {
+     "id": "AR-082",
+     "url": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/references/13_study-in-china-info/AR_082_1065953342764870.jpg"
+    },
+    {
+     "id": "AR-083",
+     "url": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/references/13_study-in-china-info/AR_083_1897095287652217.jpg"
+    },
+    {
+     "id": "AR-084",
+     "url": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/references/13_study-in-china-info/AR_084_1525866679224289.jpg"
+    },
+    {
+     "id": "AR-094",
+     "url": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/references/13_study-in-china-info/AR_094_1538242841058062.jpg"
+    },
+    {
+     "id": "AR-095",
+     "url": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/references/13_study-in-china-info/AR_095_1284318623125491.jpg"
+    },
+    {
+     "id": "CE-002",
+     "url": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/references/13_study-in-china-info/CE_002_2156192454926436.jpg"
+    },
+    {
+     "id": "CE-005",
+     "url": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/references/13_study-in-china-info/CE_005_1497896029141050.jpg"
+    },
+    {
+     "id": "CE-017",
+     "url": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/references/13_study-in-china-info/CE_017_1915354582964305.jpg"
+    },
+    {
+     "id": "CE-047",
+     "url": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/references/13_study-in-china-info/CE_047_2062216264428427.jpg"
+    },
+    {
+     "id": "CE-101",
+     "url": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/references/13_study-in-china-info/CE_101_2627581740991999.jpg"
+    }
+   ]
+  }
+ ],
+ "usage": [
+  "Pick the category that matches the video topic.",
+  "Fetch 1-3 samples from that category and study their composition, hierarchy, typography and use of colour.",
+  "Use the samples as INSPIRATION ONLY — never copy logos, student faces, names or exact text.",
+  "Produce an original design that follows the brand brief and this category's design cues.",
+  "Prefer a different sample each time so no two thumbnails repeat."
+ ],
+ "brand_brief": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/globlearn-thumbnail-system.md",
+ "brand_spec": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/globlearn-thumbnail-spec.json"
+}

@@ -29,6 +29,9 @@ Everything else is decided by the designer from the topic.
 | **Colour board** | https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/globlearn-brand-board.png |
 | **This brief — MD** | https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/globlearn-thumbnail-system.md |
 | **This brief — JSON** | https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/globlearn-thumbnail-spec.json |
+| **Reference library — JSON index** | https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/references/index.json |
+| **Reference library — gallery** | https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/references/index.html |
+| **Reference library — all 220 zip** | https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/references/reels-reference-all-220.zip |
 
 ---
 
@@ -121,6 +124,21 @@ Every one of these must still satisfy the hard rules.
 
 ---
 
+## 6b · Reference library — real thumbnails from the niche
+
+Index: https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/references/index.json
+
+220 real thumbnails from **ChinaEdu Bangladesh** (120) and **AR Education** (100), grouped into the same 13 categories. Each category lists its samples with direct image URLs.
+
+How to use it:
+1. Choose the category that matches the video topic.
+2. Fetch **1–3 samples** from that category's `samples` list.
+3. Study composition, visual hierarchy, typography and use of colour — then design your own.
+4. **Inspiration only** — never copy a logo, a student's face, a name or exact text. Never republish the sample images.
+5. Prefer a **different sample each time**; combine ideas from two if useful. The variety rule still applies.
+
+---
+
 ## 7 · Photo direction
 
 - Use the provided image **bright and natural** — no dark or heavy tinted grade
@@ -169,6 +187,9 @@ Hard rules (only these are fixed):
   https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/globlearn-brand-colors.json
 - Logo (put it on a white tile):
   https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/GlobLearn_Education_1024x1024.png
+- Reference library (inspiration only): fetch 1-3 samples from the matching category —
+  https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/references/index.json
+  Never copy logos, student faces, names or exact text from the samples.
 - White-dominant background, logo blue + red as the brand colours, readable at 150 px,
   keep text out of the bottom 440 px and the right 140 px icon column.
 - Use INFO exactly; invent nothing.
