@@ -1,187 +1,177 @@
-# GL Education — Thumbnail Generation System
+# GL Education — Thumbnail Creative Brief
 
-**Version 1.0 · for Facebook Reels / Instagram Reel / YouTube Shorts covers (9:16)**
+**Version 2 · Facebook Reels / Instagram Reel / YouTube Shorts (9:16)**
 
-Built on the brand colour system (White · Red · Logo Blue) and the layout patterns observed in 220 reference thumbnails from ChinaEdu Bangladesh and AR Education.
-
----
-
-## 1 · What to send to the AI
-
-```
-TOPIC:  one line — what the video is about
-IMAGE:  photo file or URL (student / campus / subject)
-INFO:   2–4 short facts — date, scholarship, university, program, fee, phone
-TYPE:   one of the 13 categories below, or AUTO
-LINKS:  logo · colours · this system  (raw links below)
-```
-
-Everything else — layout, type, colour, hierarchy — the agent decides using this system.
+> This is a **brief, not a template**. Design every thumbnail from scratch for its topic and image. No two thumbnails should share the same layout. Only the hard rules below are fixed — everything else is the designer's call.
 
 ---
 
-## 2 · Links (fetch these — they are the source of truth)
+## 1 · What to send
+
+```
+TOPIC:    one line — what the video is about
+IMAGE:    a photo, or a URL (student / campus / subject)
+INFO:     1–4 facts: date, scholarship, university, program, fee, phone
+CATEGORY: optional — 01–13, or leave empty for AUTO
+```
+
+Everything else is decided by the designer from the topic.
+
+---
+
+## 2 · Links (source of truth)
 
 | Asset | Raw link |
 |---|---|
 | **Logo** | https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/GlobLearn_Education_1024x1024.png |
-| **Colour tokens — JSON** | https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/globlearn-brand-colors.json |
-| **Colour tokens — CSS** | https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/globlearn-brand-tokens.css |
-| **Colour board — PNG** | https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/globlearn-brand-board.png |
-| **This system — MD** | https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/globlearn-thumbnail-system.md |
-| **This system — JSON** | https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/globlearn-thumbnail-spec.json |
+| **Colours — JSON** | https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/globlearn-brand-colors.json |
+| **Colours — CSS** | https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/globlearn-brand-tokens.css |
+| **Colour board** | https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/globlearn-brand-board.png |
+| **This brief — MD** | https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/globlearn-thumbnail-system.md |
+| **This brief — JSON** | https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/globlearn-thumbnail-spec.json |
 
 ---
 
-## 3 · Canvas
+## 3 · Hard rules — the only fixed things
 
-| Property | Value |
-|---|---|
-| Aspect ratio | **9:16** |
-| Master size | **1080 × 1920 px** |
-| Hi-res export | 2160 × 3840 px (same ratio, 2×) when asked for print/large |
-| Reference size | the saved reference thumbnails are 540 × 960 — never export below 1080 × 1920 |
-| Format | PNG (preferred) or JPG quality ≥ 95, sRGB |
-| Filename | `gl_thumb_<topic-slug>_1080x1920.png` |
+**Canvas**
+- 9:16, master **1080 × 1920 px** (export 2160 × 3840 for print)
+- PNG, or JPG at quality ≥ 95, sRGB
+- File name: `gl_thumb_<topic-slug>_1080x1920.png`
+
+**Readability**
+- Headline readable when the thumbnail is **150 px wide** in the feed
+- One focal point; nothing decorative that fights it
+- Headline short — 2–3 lines max
+
+**Platform safe areas** (this is the only geometry that is fixed)
+- Bottom **1480–1920**: keep empty of text — caption/audio overlay sits there
+- Right **940–1080 below y 600**: keep clear of text and faces — icon column
+- Top **0–200**: header zone — calm; small logo/mark is fine
+- All key content in the middle 3/4 of the frame
+
+**Logo**
+- Must appear, on a **white tile**, undistorted, clear space ≥ height of the "G"
+- Never directly on blue, never on a busy photo
+
+**Brand colour**
+- White-dominant background — no dark panels
+- Logo blue + China red are the loud colours; azure/sky as soft shapes; gold as hairline only
+- No red background with blue text, no dark navy backgrounds
+
+**Facts**
+- Use INFO exactly — dates, amounts, university names, phone
+- Never invent facts, never misspell, no placeholder text
 
 ---
 
-## 4 · Safe zones (1080 × 1920)
+## 4 · Freedom — this is where the design happens
 
-Facebook overlays interface on the reel. Keep content out of the edges:
+Everything below is **open** and should change from thumbnail to thumbnail:
 
-| Zone | Area | Rule |
+- **Composition** — headline left/right/centre; photo full-bleed, side, cut-out, circular, tilted, in a collage
+- **Photo treatment** — cut-out subject, rounded frame, arch, full-bleed with a white scrim, split, collage
+- **Background** — white, ice, sky, a large azure shape, a soft gradient; never dark
+- **Typography** — serif headline scale and weight, one red word, all-caps kicker; a big number hero
+- **Information style** — chips, table, list, badges, icons, stat blocks
+- **Accent objects** — seal, ribbon, ticket, corner marks, thin gold rules
+
+**Variety rule:** a new thumbnail must not repeat the previous one's composition. Change at least three of: photo position, headline alignment, background treatment, accent shape, badge/seal placement, how the facts are shown.
+
+---
+
+## 5 · Composition ideas — remix, don't copy
+
+1. **Big-number hero** — 100% / 2027 / #1 dominates; subject small or cropped beside it
+2. **Split editorial** — headline column one side, full-height photo the other, white gutter
+3. **Cut-out subject** — person breaks out of a circle or rounded frame, headline behind/around
+4. **Full-bleed photo + white scrim** — bright photo, clean white panel carrying the type
+5. **Centred stack** — kicker → headline → subline, photo below in an arch/rounded frame
+6. **Stat block** — portrait + 3 big numbers stacked with hairline dividers
+7. **Chip infographic** — 3–4 info chips on a white card, subject to the side
+8. **Collage** — 2–3 photos in a grid with caption strips
+9. **Event poster** — big date, venue, ticket motif, countdown
+10. **VS split** — two options compared side by side
+11. **Minimal type-led** — huge type, one azure shape, one small photo — no clutter
+12. **Seal & burst** — circular red seal, radial marks, subject at edge
+
+Every one of these must still satisfy the hard rules.
+
+---
+
+## 6 · Topic cues — what to *feature* (not how to lay it out)
+
+| # | Topic | Feature these |
 |---|---|---|
-| Top bar | y 0–200 | header only — logo ok; **no headline here** |
-| Bottom caption | y 1480–1920 | **no text** — background/photo only |
-| Right icon column | x 940–1080, y 600–1480 | **no text, no face** — like/comment/share icons |
-| Safe content area | x 60–1020, y 200–1480 | put all key content here |
+| 01 | Scholarship & Funding | the big % / tuition number, who qualifies, deadline |
+| 02 | Intake & Deadlines | date in large type, "last call", urgency |
+| 03 | CSCA & Exam Prep | exam date, free/prep offer, 2–3 points |
+| 04 | Visa Success & Stories | student + proof (letter/visa), name, university |
+| 05 | Admission Offers & Letters | offer letter, student, university |
+| 06 | University Spotlights | university name, ranking, campus, fee table |
+| 07 | Programs & Majors | major name, 2–4 career icons, eligibility |
+| 08 | Student Journey & Airport | group/airport moment, city/university, "arrived" |
+| 09 | Campus & Student Life | campus/food/lab photo, caption, university tag |
+| 10 | Events & Expos | event name, date, time, venue, free entry |
+| 11 | News & Society | event title, city, 2–3 big stats |
+| 12 | Brand & Consultation | "Book FREE Consultation", trust numbers, consultant |
+| 13 | Study in China Info & Tips | the question, 3–5 points, one red highlight |
+
+**AUTO:** infer from TOPIC + INFO when CATEGORY is empty.
 
 ---
 
-## 5 · Layout zones (1080 × 1920)
+## 7 · Photo direction
 
-| Element | Position | Size |
-|---|---|---|
-| **Logo** | x 60–340, y 70–240 | on a white tile, clear space ≥ height of "G" |
-| **Eyebrow** | x 60–800, y 250–310 | uppercase, 28 px, royal, letter-spacing 5 px |
-| **Headline** | x 60–760, y 310–780 | serif 110–150 px, 2 lines, **one red word** |
-| **Subline** | x 60–900, y 800–900 | sans 38–44 px, slate |
-| **Badge / seal** | x 790–1030, y 250–490 | red circle or ribbon, 1 per thumbnail |
-| **Photo** | x 500–1040, y 800–1340 | bright, natural, rounded frame or cut-out; face ≥ 35% frame height |
-| **Info chips** | x 60–480, y 930–1280 | 2–4 chips: intake · scholarship · fee · ranking |
-| **CTA strip** | x 60–1020, y 1360–1480 | red bar, white text, 36 px: `Apply now · globlearnedu.com` |
+- Use the provided image **bright and natural** — no dark or heavy tinted grade
+- People: face unobstructed and large (≥ 35% of frame height), eye-line in the upper third
+- Cut out on white, or place in a rounded/arch frame; never cover the face with text
+- If no image: make it type-led — big type, azure shape, simple subject icon
+- Crop freely — a tight crop often beats showing the whole photo
 
 ---
 
-## 6 · Typography
+## 8 · Quality bar — check before delivering
 
-| Role | Font | Size | Colour |
-|---|---|---|---|
-| Headline | **Fraunces** / **Playfair Display** (serif); Noto Serif SC (中文) | 110–150 px, line-height 1.05, weight 600–700 | GL Navy `#0A1F44`, **one word in China Red** |
-| Eyebrow | Inter / Manrope, uppercase | 26–30 px, letter-spacing 4–6 px | GL Royal `#1030B0` |
-| Subline | Inter / Manrope | 38–46 px | Slate `#5B6577` |
-| Chips | Inter / Manrope, semibold | 30–36 px | Royal on Ice `#F2F7FE` |
-| CTA | Inter / Manrope, bold | 34–42 px | white on China Red |
-| Big number | Fraunces / Playfair | 200–320 px | Red or Royal |
-
-**Max 3 font sizes per thumbnail.** One serif weight, one sans family. No gradient text, no drop shadows on type.
-
----
-
-## 7 · Colour (from the colour links)
-
-- **White `#FFFFFF`** — the stage, ~55% of the design
-- **GL Royal `#1030B0`** — headline base, subheads, links
-- **GL Azure `#1080F0`** — one highlight shape, icon, underline
-- **China Red `#C4161C`** — the loud colour: one red headline word, the seal, the CTA. Keep total red under ~15% of the frame.
-- **Champagne Gold `#C6A15B`** — 2 px rule or 1 px line, nothing more
-- **Ice `#F2F7FE`** / **Sky `#DCEBFF`** — light fills and soft shapes
-- **GL Navy `#0A1F44`** — display text only, never a background
-- No dark panels. No red gradients. Never red area with blue text.
+- [ ] 1080 × 1920 px, sharp at 100%
+- [ ] Headline readable at 150 px wide; one focal point
+- [ ] Nothing critical in bottom 440 px, or right 140 px below y 600
+- [ ] Logo present, white tile, not distorted
+- [ ] White-dominant, designed with the brand colours, no dark panels
+- [ ] Facts exactly from INFO — no invented dates, fees, rankings
+- [ ] Composition differs from the previous thumbnail (variety rule)
+- [ ] No watermark, no lorem ipsum, no misspelling
+- [ ] Delivered as PNG
 
 ---
 
-## 8 · Category recipes — pick the layout by topic
-
-| Type | Layout | Must-have elements |
-|---|---|---|
-| **01 Scholarship & Funding** | Big number left, student photo right, chips below | "100%" huge (red), gold ribbon, fee chip, red CTA |
-| **02 Intake & Deadlines** | Large date + "LAST CALL" ribbon, clock/countdown, photo small | deadline date, intake label, urgency red bar, 1 photo |
-| **03 CSCA & Exam Prep** | Exam-date callout, FREE stamp, checklist, laptop/phone mock | exam date, "FREE", 3–4 bullet points, device |
-| **04 Visa Success** | Student + grant letter, red success ribbon, flags | "Visa Success", name, university line, red ribbon |
-| **05 Admission Offers** | Student holding an offer letter, document mock | "Admission Success", letter mock, university logo |
-| **06 University Spotlight** | Campus hero photo, ranking badge, tuition table | university name, QS badge, tuition/fee table, intake tag |
-| **07 Programs & Majors** | Subject photo (plane/medical/chip), program list | major name, 2–4 career icons, eligibility chips |
-| **08 Student Journey & Airport** | Group photo at airport, flight-path line, suitcase | "Successfully Arrived", group photo, route/city tag |
-| **09 Campus & Student Life** | Bright campus/food/lab photos, 2–3 grid, caption strips | campus/food/lab photo, short caption, university tag |
-| **10 Events & Expos** | Event poster: date/time/venue, ticket motif, speakers | event name, date, time, venue, countdown/free entry |
-| **11 News & Society** | City skyline / global event, large numbers | event title, city, 2–3 big stats, calm layout |
-| **12 Brand & Consultation** | Consultant portrait, office photo, trust numbers | "Book FREE Consultation", portrait, 3 trust stats |
-| **13 Study in China Info & Tips** | Text-led: big question, checklist, comparison chips | question, 3–5 points, one red highlight |
-
-**AUTO rule:** if TYPE is empty, infer from TOPIC and INFO — e.g. "March Intake 2027" → 02; "100% Scholarship" → 01; "Visa approved" → 04; a university name → 06; "MBBS" → 07.
-
----
-
-## 9 · Photo handling
-
-- Use the provided image **bright and natural** — no dark or heavy tinted grade.
-- People: face unobstructed, large (≥ 35% of frame height), eye-line near upper third.
-- Cut out the subject on white or place in a **rounded frame (radius 24–40 px)**; never lose the face under text.
-- If the photo is dull: lift exposure, keep skin natural, place it inside a white rounded frame with a subtle shadow.
-- If no image is provided: use a large white/ice card plus an azure shape and a subject icon — no stock-photo guesswork.
-
----
-
-## 10 · Quality bar — check before delivering
-
-- [ ] 1080 × 1920 px, 9:16, sharp at 100%
-- [ ] Legible at **150 px wide** (feed preview thumbnail) — headline readable, one focal point
-- [ ] No text in bottom 440 px, no text/face in right 140 px below y 600
-- [ ] Headline ≤ 2 lines, one word red; max 3 font sizes
-- [ ] White background; no dark panels
-- [ ] Logo on white tile, not distorted, clear space respected
-- [ ] Correct facts: dates, amounts, university, phone — copied exactly from INFO
-- [ ] Gold only as hairline; red under ~15% and never as a background
-- [ ] No lorem ipsum, no watermarks, no misspellings
-- [ ] Deliver 1080×1920 PNG (+ 2160×3840 master if requested)
-
----
-
-## 11 · Copy-paste prompt for an AI/agent
+## 9 · Copy-paste prompt
 
 ```
-You are designing a Facebook Reels thumbnail for GL Education (GlobLearn Education), a Study-in-China consultancy.
+Design a Facebook Reels thumbnail (1080×1920, 9:16) for GL Education,
+a Study-in-China consultancy.
 
-TOPIC: {{topic}}
-IMAGE: {{image path or URL}}
-INFO:  {{2–4 facts: date, scholarship, university, program, fee, phone}}
-CATEGORY: {{one of 01–13, or AUTO}}
+TOPIC:    {{topic}}
+IMAGE:    {{attach photo or URL}}
+INFO:     {{facts — date, scholarship, university, program, fee, phone}}
+CATEGORY: {{01–13, or AUTO}}
 
-Before designing, fetch these sources and follow them exactly:
-- Brand colours (JSON): https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/globlearn-brand-colors.json
-- Brand colours (CSS):  https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/globlearn-brand-tokens.css
-- Colour board:         https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/globlearn-brand-board.png
-- Thumbnail system:     https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/globlearn-thumbnail-system.md
-- Logo:                 https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/GlobLearn_Education_1024x1024.png
+Find your own design for this topic. This is a creative brief, NOT a template —
+do not follow a fixed layout or copy a previous design. Vary composition,
+photo treatment, typography and information style every time.
 
-Rules: 1080×1920 (9:16), white background, navy serif headline with ONE red word,
-one azure shape, gold hairline, red seal or red CTA (not both loud), logo top-left on a white tile.
-Keep all text inside y 200–1480 and clear of the right 140 px; bottom 440 px stays empty of text.
-Legible at 150 px wide. Premium, bright, high-resolution, crisp.
+Hard rules (only these are fixed):
+- Fetch and follow the system:
+  https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/globlearn-thumbnail-system.md
+  and the spec:
+  https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/globlearn-thumbnail-spec.json
+- Brand colours:
+  https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/globlearn-brand-colors.json
+- Logo (put it on a white tile):
+  https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/GlobLearn_Education_1024x1024.png
+- White-dominant background, logo blue + red as the brand colours, readable at 150 px,
+  keep text out of the bottom 440 px and the right 140 px icon column.
+- Use INFO exactly; invent nothing.
 
-Deliver one PNG at 1080×1920 named gl_thumb_<topic-slug>_1080x1920.png.
+Make it feel premium, bright and sharp. Deliver one 1080×1920 PNG.
 ```
-
----
-
-## 12 · What NOT to do
-
-- No dark or black backgrounds; no navy panels
-- No red background with blue text
-- No more than one red headline word, no more than one seal
-- No text in the bottom 440 px or the right icon column
-- No logo on a busy photo or directly on blue
-- No gradient red, no gradient text, no drop shadows on type
-- Do not invent dates, fees, rankings or university names — use INFO exactly
