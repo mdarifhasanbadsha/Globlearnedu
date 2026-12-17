@@ -13,7 +13,7 @@ TOPIC:  one line — what the video is about
 IMAGE:  photo file or URL (student / campus / subject)
 INFO:   2–4 short facts — date, scholarship, university, program, fee, phone
 TYPE:   one of the 13 categories below, or AUTO
-LINKS:  logo · colours · this system · template  (raw links below)
+LINKS:  logo · colours · this system  (raw links below)
 ```
 
 Everything else — layout, type, colour, hierarchy — the agent decides using this system.
@@ -30,7 +30,6 @@ Everything else — layout, type, colour, hierarchy — the agent decides using 
 | **Colour board — PNG** | https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/globlearn-brand-board.png |
 | **This system — MD** | https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/globlearn-thumbnail-system.md |
 | **This system — JSON** | https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/globlearn-thumbnail-spec.json |
-| **Layout template — PNG** | https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/globlearn-thumbnail-template.png |
 
 ---
 
@@ -165,7 +164,6 @@ Before designing, fetch these sources and follow them exactly:
 - Brand colours (CSS):  https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/globlearn-brand-tokens.css
 - Colour board:         https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/globlearn-brand-board.png
 - Thumbnail system:     https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/globlearn-thumbnail-system.md
-- Layout template:      https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/globlearn-thumbnail-template.png
 - Logo:                 https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/GlobLearn_Education_1024x1024.png
 
 Rules: 1080×1920 (9:16), white background, navy serif headline with ONE red word,
