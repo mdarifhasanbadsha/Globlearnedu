@@ -166,33 +166,46 @@ How to use it:
 ## 9 · Copy-paste prompt
 
 ```
-Design a Facebook Reels thumbnail (1080×1920, 9:16) for GL Education,
-a Study-in-China consultancy.
+You are designing a Facebook Reels thumbnail (1080×1920, 9:16) for GL Education
+(GlobLearn Education), a Study-in-China consultancy.
 
+INPUT
 TOPIC:    {{topic}}
-IMAGE:    {{attach photo or URL}}
+IMAGE:    {{attach the photo or paste its URL}}
 INFO:     {{facts — date, scholarship, university, program, fee, phone}}
 CATEGORY: {{01–13, or AUTO}}
 
-Find your own design for this topic. This is a creative brief, NOT a template —
-do not follow a fixed layout or copy a previous design. Vary composition,
-photo treatment, typography and information style every time.
+STEP 1 — READ THE BRIEF
+Fetch and follow:
+- Thumbnail brief (MD): https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/globlearn-thumbnail-system.md
+- Thumbnail spec (JSON): https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/globlearn-thumbnail-spec.json
+- Brand colours (JSON): https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/globlearn-brand-colors.json
+- Logo: https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/GlobLearn_Education_1024x1024.png
 
-Hard rules (only these are fixed):
-- Fetch and follow the system:
-  https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/globlearn-thumbnail-system.md
-  and the spec:
-  https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/globlearn-thumbnail-spec.json
-- Brand colours:
-  https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/globlearn-brand-colors.json
-- Logo (put it on a white tile):
-  https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/GlobLearn_Education_1024x1024.png
-- Reference library (inspiration only): fetch 1-3 samples from the matching category —
-  https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/references/index.json
-  Never copy logos, student faces, names or exact text from the samples.
-- White-dominant background, logo blue + red as the brand colours, readable at 150 px,
-  keep text out of the bottom 440 px and the right 140 px icon column.
-- Use INFO exactly; invent nothing.
+STEP 2 — STUDY REAL SAMPLES
+Fetch the reference library:
+https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/references/index.json
+- Pick the category that matches TOPIC (use CATEGORY if given, otherwise AUTO).
+- Open 2–3 samples from that category's "samples" list and actually analyse them:
+  composition and focal point, visual hierarchy, headline style and scale,
+  how many words, which colour does what, photo treatment (cut-out, framed, full-bleed),
+  badge/seal/CTA treatment, what makes them clickable at small size.
+- The samples are INSPIRATION ONLY. Never copy a logo, a student's face, a name
+  or exact text, and never republish the sample images.
 
-Make it feel premium, bright and sharp. Deliver one 1080×1920 PNG.
+STEP 3 — DESIGN SOMETHING NEW
+Use what you learned, not the layout:
+- 1080×1920 (9:16), PNG, sharp at 100%
+- white-dominant background · logo blue + China red as the brand colours · gold hairline only
+- logo on a white tile (top-left), undistorted, clear space ≥ height of the "G"
+- headline readable when 150 px wide · one focal point · 2–3 lines max
+- keep text and faces out of the bottom 440 px and the right 140 px icon column
+- use INFO exactly — invent no dates, fees, rankings or names
+- composition must be new: don't reuse the previous layout — vary photo position,
+  headline alignment, background treatment, accent shape, badge placement, info style
+- bright, premium, high-detail, crisp — no dark panels, no clutter
+
+STEP 4 — DELIVER
+One PNG at 1080×1920 named gl_thumb_<topic-slug>_1080x1920.png
+Also tell me: the category you picked and which samples you analysed.
 ```
