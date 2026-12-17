@@ -1,0 +1,103 @@
+{
+  "system": "GL Education Thumbnail Generation System",
+  "version": "1.0",
+  "brand": "GL Education (GlobLearn Education)",
+  "purpose": "Facebook Reels / Instagram Reel / YouTube Shorts thumbnail (9:16)",
+  "links": {
+    "logo": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/GlobLearn_Education_1024x1024.png",
+    "colors_json": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/globlearn-brand-colors.json",
+    "colors_css": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/globlearn-brand-tokens.css",
+    "color_board": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/globlearn-brand-board.png",
+    "thumbnail_system": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/globlearn-thumbnail-system.md",
+    "thumbnail_spec": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/globlearn-thumbnail-spec.json",
+    "thumbnail_template": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/globlearn-thumbnail-template.png",
+    "thumbnail_example": "https://raw.githubusercontent.com/mdarifhasanbadsha/Globlearnedu/main/public/images/globlearn-thumbnail-example.png"
+  },
+  "canvas": {
+    "aspect": "9:16",
+    "master_px": [1080, 1920],
+    "hires_px": [2160, 3840],
+    "reference_px": [540, 960],
+    "min_export_px": [1080, 1920],
+    "format": "PNG or JPG q>=95, sRGB",
+    "filename": "gl_thumb_<topic-slug>_1080x1920.png"
+  },
+  "safe_zones": {
+    "top_bar": {"y": [0, 200], "rule": "header only, logo ok, no headline"},
+    "bottom_caption": {"y": [1480, 1920], "rule": "no text, background/photo only"},
+    "right_icons": {"x": [940, 1080], "y": [600, 1480], "rule": "no text, no face"},
+    "safe_content": {"x": [60, 1020], "y": [200, 1480]}
+  },
+  "zones": {
+    "logo": {"x": [60, 340], "y": [70, 240], "rule": "on white tile, clear space >= height of G"},
+    "eyebrow": {"x": [60, 800], "y": [250, 310], "px": 28, "casing": "uppercase", "color": "#1030B0"},
+    "headline": {"x": [60, 760], "y": [310, 780], "px": [110, 150], "lines_max": 2, "serif": true, "one_word_red": true},
+    "subline": {"x": [60, 900], "y": [800, 900], "px": [38, 44], "color": "#5B6577"},
+    "badge": {"x": [790, 1030], "y": [250, 490], "max_per_thumbnail": 1},
+    "photo": {"x": [500, 1040], "y": [800, 1340], "face_min_frame_fraction": 0.35},
+    "info_chips": {"x": [60, 480], "y": [930, 1280], "count": [2, 4]},
+    "cta": {"x": [60, 1020], "y": [1360, 1480], "bg": "#C4161C", "text": "#FFFFFF"}
+  },
+  "colors": {
+    "primary": {"white": "#FFFFFF", "china_red": "#C4161C", "royal": "#1030B0", "azure": "#1080F0"},
+    "secondary": {"ice": "#F2F7FE", "sky": "#DCEBFF", "gold": "#C6A15B", "navy": "#0A1F44", "ink": "#121826", "slate": "#5B6577", "hairline": "#DDE3EC"},
+    "ratio": {"white": 55, "royal": 14, "china_red": 14, "azure": 8, "ice": 5, "gold": 2, "sky": 2},
+    "rules": [
+      "white background, no dark panels",
+      "red is the loud colour: one red headline word, seal and CTA allowed — keep total red under ~15% of the frame",
+      "gold as 1-2px hairline only",
+      "no gradient red, no gradient text",
+      "no red area with blue text"
+    ]
+  },
+  "typography": {
+    "display": ["Fraunces", "Playfair Display", "Noto Serif SC"],
+    "body": ["Inter", "Manrope", "Noto Sans SC"],
+    "max_font_sizes": 3,
+    "no_shadow": true,
+    "no_gradient_text": true
+  },
+  "photo_rules": [
+    "bright and natural, no dark grade",
+    "face unobstructed, >= 35% frame height",
+    "cut-out on white or rounded frame radius 24-40px",
+    "if no image: white/ice card + azure shape + subject icon"
+  ],
+  "category_recipes": [
+    {"id": "01", "key": "scholarship-funding", "name": "Scholarship & Funding", "layout": "big number left, student photo right, chips below", "elements": ["100% huge red", "gold ribbon", "fee chip", "red CTA"]},
+    {"id": "02", "key": "intake-deadlines", "name": "Intake & Deadlines", "layout": "large date + LAST CALL ribbon, clock/countdown, small photo", "elements": ["deadline date", "intake label", "urgency red bar", "photo"]},
+    {"id": "03", "key": "csca-exam-prep", "name": "CSCA & Exam Prep", "layout": "exam-date callout, FREE stamp, checklist, device mock", "elements": ["exam date", "FREE", "3-4 bullets", "device"]},
+    {"id": "04", "key": "visa-success", "name": "Visa Success & Stories", "layout": "student + grant letter, red success ribbon, flags", "elements": ["Visa Success", "name", "university line", "red ribbon"]},
+    {"id": "05", "key": "admission-offers", "name": "Admission Offers", "layout": "student holding offer letter, document mock", "elements": ["Admission Success", "letter mock", "university logo"]},
+    {"id": "06", "key": "university-spotlight", "name": "University Spotlights", "layout": "campus hero, ranking badge, tuition table", "elements": ["university name", "QS badge", "tuition table", "intake tag"]},
+    {"id": "07", "key": "programs-majors", "name": "Programs & Majors", "layout": "subject photo, program list", "elements": ["major name", "2-4 career icons", "eligibility chips"]},
+    {"id": "08", "key": "student-journey-airport", "name": "Student Journey & Airport", "layout": "group photo at airport, flight-path line, suitcase", "elements": ["Successfully Arrived", "group photo", "route/city tag"]},
+    {"id": "09", "key": "campus-life", "name": "Campus & Student Life", "layout": "bright campus/food/lab photos, 2-3 grid, caption strips", "elements": ["photo", "short caption", "university tag"]},
+    {"id": "10", "key": "events-expos", "name": "Events & Expos", "layout": "event poster: date/time/venue, ticket motif, speakers", "elements": ["event name", "date", "time", "venue", "countdown/free entry"]},
+    {"id": "11", "key": "news-society", "name": "News & Society", "layout": "city skyline / global event, large numbers", "elements": ["event title", "city", "2-3 big stats", "calm layout"]},
+    {"id": "12", "key": "brand-consultation", "name": "Brand & Consultation", "layout": "consultant portrait, office photo, trust numbers", "elements": ["Book FREE Consultation", "portrait", "3 trust stats"]},
+    {"id": "13", "key": "study-in-china-info", "name": "Study in China Info & Tips", "layout": "text-led: big question, checklist, comparison chips", "elements": ["question", "3-5 points", "one red highlight"]}
+  ],
+  "quality_checklist": [
+    "1080x1920 px, sharp at 100%",
+    "legible at 150px wide",
+    "no text in bottom 440px; no text/face in right 140px below y 600",
+    "headline <= 2 lines, one red word, max 3 font sizes",
+    "white background, no dark panels",
+    "logo on white tile, undistorted, clear space",
+    "facts copied exactly from INFO (dates, amounts, university, phone)",
+    "gold only hairline, red once loudly",
+    "no watermarks, no lorem ipsum, no misspellings",
+    "deliver 1080x1920 PNG"
+  ],
+  "output": {
+    "primary": "1080x1920 PNG",
+    "master_optional": "2160x3840 PNG",
+    "naming": "gl_thumb_<topic-slug>_1080x1920.png"
+  },
+  "input_contract": {
+    "required": ["TOPIC", "IMAGE or none", "INFO"],
+    "optional": ["TYPE (01-13 or AUTO)"],
+    "links": "send the links in this file's links object"
+  }
+}
