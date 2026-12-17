@@ -1,0 +1,43 @@
+/* GL Education — brand tokens (White · Red · Logo Blue)
+   Study in China · Scholarships · Admission · Visa Support
+   Copy into :root, or link this file. */
+
+:root {
+  /* PRIMARY — the top three */
+  --gl-white:    #FFFFFF;  /* stage: 55% of any layout */
+  --gl-red:      #C4161C;  /* China red: CTA, emphasis, seal — flat */
+  --gl-royal:    #1030B0;  /* logo blue: headlines, buttons, links */
+  --gl-azure:    #1080F0;  /* logo blue bright: shapes, icons */
+
+  /* SECONDARY — scenery */
+  --gl-ice:      #F2F7FE;  /* alt sections, fields */
+  --gl-sky:      #DCEBFF;  /* soft shapes behind content */
+  --gl-gold:     #C6A15B;  /* 1px hairlines, awards — ~2% */
+  --gl-navy:     #0A1F44;  /* display text only — never a background */
+  --gl-ink:      #121826;  /* body text */
+  --gl-slate:    #5B6577;  /* captions, meta */
+  --gl-hairline: #DDE3EC;  /* borders, dividers */
+
+  /* GRADIENTS — bright only */
+  --gl-gradient-signal:   linear-gradient(120deg, #1030B0 0%, #1080F0 55%, #5AB0FF 100%);
+  --gl-gradient-daylight: linear-gradient(180deg, #FFFFFF 0%, #EAF4FF 100%);
+
+  /* TYPE */
+  --gl-font-display: "Fraunces", "Playfair Display", Georgia, "Noto Serif SC", serif;
+  --gl-font-body:    "Inter", "Manrope", system-ui, "Noto Sans SC", sans-serif;
+
+  /* SHAPE */
+  --gl-radius: 14px;
+  --gl-radius-button: 12px;
+  --gl-shadow: 0 8px 24px rgba(10, 31, 68, 0.08);
+}
+
+/* Base utilities */
+.gl-surface   { background: var(--gl-white); color: var(--gl-ink); }
+.gl-surface-tint { background: var(--gl-ice); color: var(--gl-ink); }
+.gl-headline  { font-family: var(--gl-font-display); color: var(--gl-navy); font-weight: 600; }
+.gl-emphasis  { color: var(--gl-red); }
+.gl-cta       { background: var(--gl-red); color: #fff; border-radius: var(--gl-radius-button); font-weight: 600; }
+.gl-btn-blue  { background: var(--gl-royal); color: #fff; border-radius: var(--gl-radius-button); font-weight: 600; }
+.gl-hairline  { border-top: 2px solid var(--gl-gold); width: 70px; }
+.gl-seal      { border: 2px solid var(--gl-red); color: var(--gl-red); border-radius: 50%; background: #fff; }
